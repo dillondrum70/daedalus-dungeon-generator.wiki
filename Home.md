@@ -6,6 +6,10 @@
 
 ## Design
 
+### Generation
+
+### Lights
+
 ## Process
 
 ## Classes
