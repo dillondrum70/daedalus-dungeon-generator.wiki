@@ -6,6 +6,12 @@
 
 ### Generation
 
+### A* Pathfinding
+
+### Delaunay Tetrahedralization
+
+### Minimum Spanning Tree
+
 ### Lights
 
 # Process
