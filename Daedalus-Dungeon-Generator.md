@@ -4,17 +4,31 @@
 
 # Design
 
-### Generation
+High level overviews of specific concepts
 
-### A* Pathfinding
+### Generation
 
 ### Delaunay Tetrahedralization
 
 ### Minimum Spanning Tree
 
+### A* Pathfinding
+
 ### Lights
 
 # Process
+
+### Grid
+
+### Place Rooms
+
+### Delaunay Tetrahedralization
+
+### Minimum Spanning Tree
+
+### A*
+
+### Place Assets
 
 # Classes
 
