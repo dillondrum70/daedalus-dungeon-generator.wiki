@@ -15,7 +15,7 @@
 * Room
 
 * AStar
-** AStarNode
+**AStarNode
 ** Directions
 
 * Grid
