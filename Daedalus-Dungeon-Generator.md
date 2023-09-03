@@ -1,18 +1,16 @@
-# Daedalus Dungeon Generator
+# Overview
 
-## Overview
+# Intent
 
-## Intent
-
-## Design
+# Design
 
 ### Generation
 
 ### Lights
 
-## Process
+# Process
 
-## Classes
+# Classes
 
 * DungeonGenerator
 
