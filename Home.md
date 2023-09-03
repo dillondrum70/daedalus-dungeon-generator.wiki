@@ -15,19 +15,19 @@
 * Room
 
 * AStar
-**AStarNode
-** Directions
+* *AStarNode
+* * Directions
 
 * Grid
-** Cell
-** CellTypes
+* * Cell
+* * CellTypes
 
 * DelaunayTriangulation
-** Edge
-** Triangle
-** Tetrahedron
-** Circumcircle
-** Circumsphere
+* * Edge
+* * Triangle
+* * Tetrahedron
+* * Circumcircle
+* * Circumsphere
 
 * MinumumSpanningTree
 
