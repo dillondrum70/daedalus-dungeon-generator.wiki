@@ -37,7 +37,7 @@ A simpler algorithm is Delaunay Triangulation which operates in two dimensions m
 
 1. Inductiveload.  A Delaunay triangulation of a random set of 100 points in a plane. 13 Apr. 2007. Wikipedia, Self-Published, https://en.wikipedia.org/wiki/Delaunay_triangulation#/media/File:Delaunay_Triangulation_(100_Points).svg. Accessed 4 Sept. 2023. 
 
-2. 
+2. SCIco, director. Delaunay Triangulation. YouTube, YouTube, 9 May 2020, https://www.youtube.com/watch?v=GctAunEuHt4&amp;ab_channel=SCIco. Accessed 4 Sept. 2023. 
 
 
 
