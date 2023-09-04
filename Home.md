@@ -70,6 +70,8 @@ Without stairs, the hallway cells are disconnected.
 
 ### 6. Place Assets
 
+The last step is to place assets.  While many of the assets reside within the prefabs for rooms, hallways, and stairs that are placed earlier, there are other assets not part of those prefabs.  Walls and pillars are the main assets not placed during generation until this step.  Walls because depending on what the surrounding cells are, some hallways and room cells might not have walls on certain sides.  Pillars are placed here instead of in prefabs because stair cases must be rotated to face the correct direction.  This means that if the quartered sections of the pillars in the corners of room prefabs are not of order 4 symmetry, then the meshes will not line up properly causes graphical errors.  Having a separate step for pillars allows for more freedom on the art side.
+
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/396a875d-4641-4b5e-a2e2-a660087bd332)
 
 # Editor Tool
