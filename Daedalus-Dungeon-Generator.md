@@ -12,10 +12,6 @@ High level overviews of specific concepts
 
 ### [[Delaunay Tetrahedralization]]
 
-Delaunay Tetrahedralization is a method of adding points to a graph and connecting them with lines in such a way that they form triangles, no lines overlap, and and the angles formed by said triangles are as large as possible (avoiding highly acute, small angles that cause lines to be close together).
-
-A simpler algorithm is Delaunay Triangulation which operates in two dimensions making it easier to explain.  Where points in a tetrahedralization are contained by a tetrahedron's circumsphere, triangulation uses the circumcircle of triangles.
-
 ### Minimum Spanning Tree
 
 ### A* Pathfinding
