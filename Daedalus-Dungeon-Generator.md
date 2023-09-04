@@ -12,7 +12,7 @@ High level overviews of specific concepts
 
 ### [[Delaunay Tetrahedralization]]
 
-### Minimum Spanning Tree
+### [[Minimum Spanning Tree]]
 
 ### A* Pathfinding
 
