@@ -20,19 +20,23 @@ High level overviews of specific concepts
 
 # Process
 
-### Grid
+### 1. Grid
+
+The first part of the project that acts as the backbone for everything else is the Grid component.  This stores the state of all cells in the dungeon that way they can later be populated with assets.
 
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/00a45fe7-3799-4775-8ed8-c33ee8c574f4) 
 
-### Place Rooms
+### 2. Place Rooms
 
-### Delaunay Tetrahedralization
+### 3. Delaunay Tetrahedralization
 
-### Minimum Spanning Tree
+### 4. Minimum Spanning Tree
 
-### A*
+### 5. Adding random hallways
 
-### Place Assets
+### 6. A*
+
+### 7. Place Assets
 
 # Classes
 
