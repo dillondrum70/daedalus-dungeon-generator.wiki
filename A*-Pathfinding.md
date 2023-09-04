@@ -1,1 +1,17 @@
-A*
+## Overview
+
+A* is a popular pathfinding algorithm often called a "best-first" search that often outperforms all other algorithms currently.  It uses a system of using a Priority Queue to choose the next node to visit based on the value F that is characterized by H + G where H is Manhattan Distance (in this case) to the goal and the distance from the start based on the current path, calculated by incrementing the g value for each node visited.  
+
+Manhattan Distance, one of the heuristics of A* that guides its pathfinding, is calculated by assuming the algorithm can only move in one of the four cardinal directions on a rectangular grid as opposed to "as the crow flies."
+
+## Stairs
+
+With a 3D version of A*, the addition would normally include just the additional dimension, but for hallways, we need staircases.  As a result, I add 2 cells for staircases where the bottom cell contains the stairs and the upper cell is a space allowing a player to climb the stairs.  The staircases cost 5 H to travel to instead of the standard 1 H of a normal hallway to dissuade the algorithm from needlessly creating stairs.
+
+## Process
+
+1. Save a list of open nodes and closed nodes.
+
+2. Add the next node with the least F (closest to the goal), visit all adjacent cells by adding them to the open lists, and add the cell to the visited list.  Stop searching if the next node is the goal.
+
+3. Repeat for each node until the goal is reached.
