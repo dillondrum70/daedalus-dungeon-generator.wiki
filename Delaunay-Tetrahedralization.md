@@ -10,5 +10,11 @@ Inductiveload.  A Delaunay triangulation of a random set of 100 points in a plan
 
 A simpler algorithm is Delaunay Triangulation which operates in two dimensions making it easier to explain.  Where points in a tetrahedralization are contained by a tetrahedron's circumsphere, triangulation uses the circumcircle of triangles.  For reference, a tetrahedron is a shape comprised of four triangles and four points total.
 
+## Process
+
+1. Create a triangle that encompasses every point.
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/e8dac3e3-747e-45b0-9053-e3b24e22f302)
+
 
 
