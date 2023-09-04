@@ -56,7 +56,13 @@ After determining which rooms are connected, we loop through each edge (hallway)
 
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/5cac1d31-2d9a-46aa-8f3c-d65d150fd68c)
 
+Without stairs, the hallway cells are disconnected.
+
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/92ca9408-b8a1-4401-a480-66e1f9e8a55a)
+
+Red - Hallway
+Blue - Stairs
+Green - Space above staircase so player as room to climb the staircase
 
 ### 6. Place Assets
 
