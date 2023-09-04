@@ -1,4 +1,4 @@
-_**Notice:  The documentation for this project is currently under construction**_
+_Notice:  The documentation for this project is currently under construction_
 
 # Overview
 
