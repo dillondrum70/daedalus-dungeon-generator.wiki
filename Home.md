@@ -72,7 +72,7 @@ Without stairs, the hallway cells are disconnected.
 
 ### Runtime
 
-* DungeonGenerator
+* DungeonGenerator <- Entry point for the project
 
 * Room
 
