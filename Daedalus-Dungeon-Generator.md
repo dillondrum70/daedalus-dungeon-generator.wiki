@@ -28,15 +28,35 @@ The first part of the project that acts as the backbone for everything else is t
 
 ### 2. Place Rooms
 
+Rooms of various sizes are spawned at random locations within the grid.  We spawn Room prefabs and scale them to fit the grid cell.  If you would like to modify the room's assets, you can visit the Room prefab and swap them out.  Then those assets will be instantiated in place of room cells.
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/00d3cc80-a759-43bb-8925-94f66facca4c)
+
 ### 3. Delaunay Tetrahedralization
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/2e1feaf8-254a-4635-94c4-955492fff7a1)
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/46ef57c0-4e03-4255-b2ba-18248823fe43)
 
 ### 4. Minimum Spanning Tree
 
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/ed555400-c66e-470e-a32a-2fe8d3cd26b7)
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/4c8e5fbf-35cc-4819-ae4a-d9eacc527aba)
+
 ### 5. Adding random hallways
+
+
 
 ### 6. A*
 
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/5cac1d31-2d9a-46aa-8f3c-d65d150fd68c)
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/92ca9408-b8a1-4401-a480-66e1f9e8a55a)
+
 ### 7. Place Assets
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/396a875d-4641-4b5e-a2e2-a660087bd332)
 
 # Classes
 
