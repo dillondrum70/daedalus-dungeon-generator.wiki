@@ -16,8 +16,6 @@ High level overviews of specific concepts
 
 ### [[A* Pathfinding]]
 
-### Lights
-
 # Process
 
 ### Grid
