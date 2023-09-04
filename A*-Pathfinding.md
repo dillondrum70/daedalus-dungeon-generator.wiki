@@ -10,7 +10,7 @@ With a 3D version of A*, the addition would normally include just the additional
 
 ## Process
 
-1. Save a list of open nodes and closed nodes.
+1. Save a list of open nodes (in a Priority Queue that sorts for the lowest F value) and closed nodes.
 
 2. Add the next node with the least F (closest to the goal), visit all adjacent cells by adding them to the open lists, and add the cell to the visited list.  Stop searching if the next node is the goal.
 
