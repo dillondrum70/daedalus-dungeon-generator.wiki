@@ -74,15 +74,15 @@ Without stairs, the hallway cells are disconnected.
 
 # Editor Tool
 
-
-
-
-
-
-
-
-
-
+/
+/
+/
+/
+/
+/
+/
+/
+/
 
 # Classes
 
