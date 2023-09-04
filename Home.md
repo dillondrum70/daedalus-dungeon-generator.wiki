@@ -52,7 +52,7 @@ The green line represents the MST.
 
 ### 5. A*
 
-After determining which rooms are connected, we loop through each edge (hallway), start at one end, and use A* to pathfind to the other end of the hallway.  The algorithm uses stairs to move upwards.  We use Manhattan Distance as our heuristic for finding H since we can only move in one of the four cardinal directions from any hallway and straight up or down since stairwells include 2 cells vertically.
+After determining which rooms are connected, we loop through each edge (hallway), start at one end, and use A* to pathfind to the other end of the hallway.  The algorithm uses stairs to move upwards.  We use Manhattan Distance as our heuristic for finding H since we can only move in one of the four cardinal directions from any hallway and straight up or down since stairwells include 2 cells vertically.  There are also some extra generation rules we use like forcing paths to end on the same Y level in the grid as the room rather than ending above or below the target cell in the room.
 
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/5cac1d31-2d9a-46aa-8f3c-d65d150fd68c)
 
