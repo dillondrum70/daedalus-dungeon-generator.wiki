@@ -1,6 +1,6 @@
 ## Overview
 
-Delaunay Tetrahedralization is a method of adding points to a three dimensional graph and connecting them with lines in such a way that they form triangles, no lines overlap, and and the angles formed by said triangles are as large as possible (avoiding highly acute, small angles that cause lines to be close together).
+Delaunay Tetrahedralization is a method of adding points to a three dimensional graph and connecting them with lines in such a way that they form tetrahedrons (synonymous with tetrahedrals), no lines overlap, and and the angles formed by edges from said tetrahedronsare as large as possible (avoiding highly acute, small angles that cause lines to be close together).
 
 ## Triangulation
 
@@ -9,7 +9,7 @@ Delaunay Tetrahedralization is a method of adding points to a three dimensional 
 
 A simpler algorithm is Delaunay Triangulation which operates in two dimensions making it easier to explain.  Where points in a tetrahedralization are contained by a tetrahedron's circumsphere, triangulation uses the circumcircle of triangles.  For reference, a tetrahedron is a shape comprised of four triangles and four points total.
 
-## Process
+## Triangulation Process
 
 1. Create a triangle that encompasses every point.
 
@@ -33,13 +33,27 @@ A simpler algorithm is Delaunay Triangulation which operates in two dimensions m
 
 5.  Remove all edges connected to the super-triangle.
 
+## Tetrahedralization
+
+Tetrahedralization is very similar to Triangulation.  It adds an extra dimmension.  Where a triangle is three edges, a tetrahedron is four triangles.  Hallways won't cross due to this process and closer rooms will be connected rather than rooms on opposite corners for example.
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/6b168783-f87e-4dfa-a029-0771d94f310c)
+[3]
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/00139e49-8e77-49c1-b121-106e64f7bf68)
+[3]
+
+## Errors
+
+Degenerate Tetrahedrons - Tetrahedrons become degenerate as the four points that comprise them approach the same plane.  This causes their circumsphere to grow exponentially until it is undefined as they lie on the same line.  Degenerate Triangles are a similar issue in Triangulation when the three points lie on the same line.  This phenomenon can cause the algorithm to fail.  Currently, there is not case to handle this issue, however it is a rare occurence and typically will only throw off the resulting tetrahedralization slightly.
+
 ## Image Citations
 
 1. Inductiveload.  A Delaunay triangulation of a random set of 100 points in a plane. 13 Apr. 2007. Wikipedia, Self-Published, https://en.wikipedia.org/wiki/Delaunay_triangulation#/media/File:Delaunay_Triangulation_(100_Points).svg. Accessed 4 Sept. 2023. 
 
 2. SCIco, director. Delaunay Triangulation. YouTube, YouTube, 9 May 2020, https://www.youtube.com/watch?v=GctAunEuHt4&amp;ab_channel=SCIco. Accessed 4 Sept. 2023. 
 
-
+3. Taken directly from the project in its early stages.
 
 
 
