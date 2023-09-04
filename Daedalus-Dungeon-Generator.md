@@ -4,7 +4,7 @@ Daedalus Dungeon Generator is a plugin for Unity that can generate random dungeo
 
 # Intent
 
-This project was made as a final project for my Intro to AI course at Champlain College.  I decided later on that the project could be helpful to others so I decided to clean it up, add some editor tools to expand its use cases, and add documentation to make it easier to use and learn.  In the future, I may revisit some features to optimize them and add extra functionality.
+This project was made as a final project for my AI in Games course at Champlain College.  I decided later on that the project could be helpful to others so I decided to clean it up, add some editor tools to expand its use cases, and add documentation to make it easier to use and learn.  In the future, I may revisit some features to optimize them and add extra functionality.
 
 # Design
 
