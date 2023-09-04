@@ -14,7 +14,7 @@ High level overviews of specific concepts
 
 ### [[Minimum Spanning Tree]]
 
-### A* Pathfinding
+### [[A* Pathfinding]]
 
 ### Lights
 
