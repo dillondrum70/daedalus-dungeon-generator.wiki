@@ -10,9 +10,11 @@ This project was made as a final project for my AI in Games course at Champlain 
 
 High level overviews of specific concepts
 
-### Generation
+### [[Delaunay Tetrahedralization]]
 
-### Delaunay Tetrahedralization
+Delaunay Tetrahedralization is a method of adding points to a graph and connecting them with lines in such a way that they form triangles, no lines overlap, and and the angles formed by said triangles are as large as possible (avoiding highly acute, small angles that cause lines to be close together).
+
+A simpler algorithm is Delaunay Triangulation which operates in two dimensions making it easier to explain.  Where points in a tetrahedralization are contained by a tetrahedron's circumsphere, triangulation uses the circumcircle of triangles.
 
 ### Minimum Spanning Tree
 
@@ -23,6 +25,8 @@ High level overviews of specific concepts
 # Process
 
 ### Grid
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/00a45fe7-3799-4775-8ed8-c33ee8c574f4) 
 
 ### Place Rooms
 
