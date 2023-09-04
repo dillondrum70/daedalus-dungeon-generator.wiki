@@ -60,9 +60,9 @@ Without stairs, the hallway cells are disconnected.
 
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/92ca9408-b8a1-4401-a480-66e1f9e8a55a)
 
-Red - Hallway
-Blue - Stairs
-Green - Space above staircase so player as room to climb the staircase
+* Red - Hallway
+* Blue - Stairs
+* Green - Space above staircase so player as room to climb the staircase
 
 ### 6. Place Assets
 
