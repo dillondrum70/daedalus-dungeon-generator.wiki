@@ -53,8 +53,8 @@ This is the entry point for the project.  This class has most of the functions t
 |AlwaysDestroy(UnityEngine.Object obj)|void  | |
 |GenerateRandomRooms()|void  | |
 |CreateConnectedMap()|void  | |
-|AddRandomHallways(ref List<Edge> minSpanTree, ref List<Edge> excluded)|void  | |
-|ConvertEdgesBackToRooms(List<Edge> finalMap)|void  | |
+|AddRandomHallways(ref List<[[Edge]]> minSpanTree, ref List<[[Edge]]> excluded)|void  | |
+|ConvertEdgesBackToRooms(List<[[Edge]]> finalMap)|void  | |
 |CarveHallways()|void  | |
 |PlaceWalls()|void  | |
 |PlacePillar(Vector3Int currentIndex)|void  | |
