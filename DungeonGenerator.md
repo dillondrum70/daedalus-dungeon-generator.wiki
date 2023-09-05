@@ -2,6 +2,7 @@
 
 # Private Members
 
+|Name|Type|Description|
 |:---|:---|:---|
 |grid| Grid| |
 |dungeonParent| Transform| |
