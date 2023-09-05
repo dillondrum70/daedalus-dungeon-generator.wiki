@@ -89,7 +89,7 @@ Menu option that opens the editor.
 * Save Path - Directory where the prefab of the dungeon will be saved
 * Choose Folder - Opens a Folder Dialog and sets DungeonGenerator.savePath to the resulting folder path
 * File Name - The name of the file that the dungeon layout will be saved to (without the .prefab extension)
-* Dungeon Parent Object - This should remain untouched, but if the dungeon is not being saved to this prefab, references may have gotten tangled up somehow causing the stored Dungeon Parent Object to be hidden in the hierarchy so this is exposed so the user can simply drag the actual Dungeon GameObject reference into the window to solve the issue
+* Dungeon Parent Object - This should remain untouched, but if an empty dungeon is being saved to the prefab when one has been generated, references may have gotten tangled up somehow causing the stored Dungeon Parent Object to be hidden in the hierarchy so this is exposed so the user can simply drag the actual Dungeon GameObject reference into the window to solve the issue
 * Save to Prefab - Takes savePath and fileName, then saves the dungeon to a prefab at <Save Path> + "/" + fileName + ".prefab"
 
 The resulting prefab should have the following hierarchy architecture with dungeon assets under Paths and Rooms:
