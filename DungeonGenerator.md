@@ -6,12 +6,12 @@ This is the entry point for the project.  This class has most of the functions t
 
 |Name|Type|Description|
 |:---|:---|:---|
-|grid| Grid| |
-|dungeonParent| Transform| |
-|room| GameObject| |
-|roomParent| Transform| |
-|numRandomRooms| int| |
-|maxSize| Vector3| |
+|grid| Grid| Stores the reference to the grid component.|
+|dungeonParent| Transform| Parent transform under which all prefabs spawned during generation.  This is also the prefab saved with the Editor Tool|
+|room| GameObject| This is the room spawned in grid cells marked by CellTypes.ROOM.|
+|roomParent| Transform| This is the transform parent under which room prefabs, walls, and pillars are spawned.|
+|numRandomRooms| int| Number of random rooms spawned during every generation.|
+|maxSize| Vector3| Maximum size the rooms can be randomized between in all three dimensions.  Currently, the Y dimension is not properly supported.|
 |minSize| Vector3| |
 |pathParent| Transform| |
 |hallPrefab| GameObject| |
