@@ -38,10 +38,10 @@ This is the entry point for the project.  This class has most of the functions t
 
 |Name|Type|Description|
 |:---|:---|:---|
-|cellDimensions| Vector3 | |
-|gridDimensions| Vector3 | |
-|onDungeonClear| UnityEvent | |
-|onDungeonGenerate| UnityEvent | |
+|cellDimensions| Vector3 | Dimensions of a singular cell in Unity units.  Width, Height, and Depth respectively in X, Y, and Z components.|
+|gridDimensions| Vector3 | Dimensions of the entire grid in terms of cells.  Width, Height, and Depth respectively in X, Y, and Z components.|
+|onDungeonClear| UnityEvent | Event that handles external functions at the beginning of Clear()|
+|onDungeonGenerate| UnityEvent | Event that handles external functions at the end of Generate()|
 
 # Private Methods
 
