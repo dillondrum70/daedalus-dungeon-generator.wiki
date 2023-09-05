@@ -67,5 +67,7 @@
 
 # Public Methods
 
-void Clear()
-void Generate()
+|Name|Return Type|Description|
+|:---|:---|:---|
+|void|Clear() | |
+|void|Generate() | |
