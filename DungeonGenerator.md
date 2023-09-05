@@ -27,12 +27,12 @@ This is the entry point for the project.  This class has most of the functions t
 |percentEnableLights| float| |
 |displayAlgorithmTime| bool| |
 |extraHallwaysFactor| float| |
-|rooms| List<Room>| |
-|tetrahedrons| List<Tetrahedron>| |
-|superTetrahedron| Tetrahedron| |
-|totalEdges| Dictionary<Vector3, List<Edge>>| |
-|minAlgorithm| MinimumSpanningTree| |
-|roomMap| Dictionary<Room, List<Room>>| |
+|rooms| List<[[Room]]>| |
+|tetrahedrons| List<[[Tetrahedron]]>| |
+|superTetrahedron| [[Tetrahedron]]| |
+|totalEdges| Dictionary<Vector3, List<[[Edge]]>>| |
+|minAlgorithm| [[MinimumSpanningTree]]| |
+|roomMap| Dictionary<[[Room]], List<[[Room]]>>| |
 
 # Public Members
 
