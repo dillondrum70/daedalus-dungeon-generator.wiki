@@ -100,37 +100,37 @@ The resulting prefab should have the following hierarchy architecture with dunge
 
 ### Runtime
 
-* DungeonGenerator <- Entry point for the project
+* [[DungeonGenerator]] <- Entry point for the project
 
-* Room
+* [[Room]]
 
-* AStar
-  * AStarNode
-  * Directions
+* [[AStar]]
+  * [[AStarNode]]
+  * [[Directions]]
 
-* Grid
-  * Cell
-  * CellTypes
+* [[Grid]]
+  * [[Cell]]
+  * [[CellTypes]]
 
-* DelaunayTriangulation
-  * Edge
-  * Triangle
-  * Tetrahedron
-  * Circumcircle
-  * Circumsphere
+* [[DelaunayTriangulation]]
+  * [[Edge]]
+  * [[Triangle]]
+  * [[Tetrahedron]]
+  * [[Circumcircle]]
+  * [[Circumsphere]]
 
-* MinumumSpanningTree
+* [[MinumumSpanningTree]]
 
-* PriorityQueue
+* [[PriorityQueue]]
 
 ### Editor
 
-* SaveDungeonEditor
+* [[SaveDungeonEditor]]
 
 ### Sample
 
-* DemoClass
+* [[DemoClass]]
 
-* CameraOrbit
+* [[CameraOrbit]]
 
-* PlayerMovement
+* [[PlayerMovement]]
