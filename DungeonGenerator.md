@@ -11,8 +11,8 @@ This is the entry point for the project.  This class has most of the functions t
 |room| GameObject|This is the room spawned in grid cells marked by [[CellTypes]].ROOM. |
 |roomParent| Transform|This is the transform parent under which room prefabs, walls, and pillars are spawned. |
 |numRandomRooms| int|Number of random rooms spawned during every generation. |
-|maxSize| Vector3|Maximum size the rooms can be randomized between in all three dimensions.  Currently, the Y dimension is not properly supported. |
-|minSize| Vector3| |
+|maxSize| Vector3|Maximum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [minSize, **maxSize**].  Currently, the Y dimension is not properly supported. |
+|minSize| Vector3| Minimum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [**minSize**, maxSize].  Currently, the Y dimension is not properly supported.|
 |pathParent| Transform| |
 |hallPrefab| GameObject| |
 |stairsPrefab| GameObject| |
