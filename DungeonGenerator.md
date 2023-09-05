@@ -43,7 +43,7 @@
 
 # Private Methods
 
-void Start()
+
 void OnDestroy()
 void Setup()
 void AlwaysDestroy(UnityEngine.Object obj)
@@ -62,6 +62,36 @@ void EmptyCellWall(Vector3Int currentIndex, Vector3Int adjacentIndex)
 Quaternion GetStairRotation(Vector3Int lastIndices, Vector3Int currentIndices)
 Quaternion GetWallRotation(Vector3Int lastIndices, Vector3Int currentIndices)
 void OnDrawGizmos()
+
+|Name|Return Type|Description|
+|:---|:---|:---|
+|Start()|void  | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
+|| | |
 
 # Public Methods
 
