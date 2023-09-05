@@ -4,7 +4,7 @@
 * [[Delaunay Tetrahedralization]]
 * [[Minimum Spanning Tree]]
 
-[[Home]][Process](#process)
+[Process]([[Home]]#process)
 
 [Editor Tool](#editor-tool)
 
