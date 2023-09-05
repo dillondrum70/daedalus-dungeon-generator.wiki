@@ -4,4 +4,8 @@
 * [[Delaunay Tetrahedralization]]
 * [[Minimum Spanning Tree]]
 
+[Process](#process)
+
+[Editor Tool](#editor-tool)
+
 ## Classes
