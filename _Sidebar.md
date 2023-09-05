@@ -1,5 +1,5 @@
 # [[Home]]
-    ## Design
-    * [[A* Pathfinding]]
-    * [[]]
-    * [[]]
+## Design
+* [[A* Pathfinding]] 
+* [[Delaunay Tetrahedralization]]
+* [[Minimum Spanning Tree]]
