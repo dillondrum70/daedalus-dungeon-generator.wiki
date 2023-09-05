@@ -2,33 +2,34 @@
 
 # Private Members
 
-Grid grid
-Transform dungeonParent
-GameObject room
-Transform roomParent
-int numRandomRooms
-Vector3 maxSize
-Vector3 minSize
-Transform pathParent
-GameObject hallPrefab
-GameObject stairsPrefab
-GameObject stairSpacePrefab
-GameObject wallPrefab
-GameObject doorwayPrefab
-GameObject pillarPrefab
-GameObject archPrefab
-GameObject archPillarPrefab
-GameObject wallFaceOutPrefab
-GameObject noTorchWall
-float percentEnableLights
-bool displayAlgorithmTime
-float extraHallwaysFactor
-List<Room> rooms
-List<Tetrahedron> tetrahedrons
-Tetrahedron superTetrahedron
-Dictionary<Vector3, List<Edge>> totalEdges
-MinimumSpanningTree minAlgorithm
-Dictionary<Room, List<Room>> roomMap
+|:---|:---|
+|grid|Grid|
+|dungeonParent|Transform|
+|room|GameObject|
+|roomParent|Transform|
+|numRandomRooms|int|
+|maxSize|Vector3|
+|minSize|Vector3|
+|pathParent|Transform|
+|hallPrefab|GameObject|
+|stairsPrefab|GameObject|
+|stairSpacePrefab|GameObject|
+|wallPrefab|GameObject|
+|doorwayPrefab|GameObject|
+|pillarPrefab|GameObject|
+|archPrefab|GameObject|
+|archPillarPrefab|GameObject|
+|wallFaceOutPrefab|GameObject|
+|noTorchWall|GameObject|
+|percentEnableLights|float|
+|displayAlgorithmTime|bool|
+|extraHallwaysFactor|float|
+|rooms|List<Room>|
+|tetrahedrons|List<Tetrahedron>|
+|superTetrahedron|Tetrahedron|
+|totalEdges|Dictionary<Vector3, List<Edge>>|
+|minAlgorithm|MinimumSpanningTree|
+|roomMap|Dictionary<Room, List<Room>>|
 
 # Public Members
 
