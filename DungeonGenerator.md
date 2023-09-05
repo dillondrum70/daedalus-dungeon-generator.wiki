@@ -34,10 +34,12 @@
 
 # Public Members
 
-Vector3 cellDimensions
-Vector3 gridDimensions
-UnityEvent onDungeonClear
-UnityEvent onDungeonGenerate
+|Name|Type|Description|
+|:---|:---|:---|
+|cellDimensions| Vector3 | |
+|gridDimensions| Vector3 | |
+|onDungeonClear| UnityEvent | |
+|onDungeonGenerate| UnityEvent | |
 
 # Private Methods
 
