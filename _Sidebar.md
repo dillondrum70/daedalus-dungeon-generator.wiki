@@ -5,5 +5,6 @@
 * [[Minimum Spanning Tree]]
 
 ## [[Editor Tool]]
+=================================
 
 ## Classes
