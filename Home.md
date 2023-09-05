@@ -1,6 +1,6 @@
 _Notice:  The documentation for this project is currently under construction_
 
-https://img.shields.io/badge/project-status_pre-release-yellow
+![Static Badge](https://img.shields.io/badge/Project%20Status-Pre--Release-yellow)
 
 # Overview
 
