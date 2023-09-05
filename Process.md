@@ -1,3 +1,9 @@
+# Overview
+
+This page covers what steps DungeonGenerator takes to achieve its goal.
+
+# Steps
+
 ### 1. Grid
 
 The first part of the project that acts as the backbone for everything else is the Grid component.  This stores the state of all cells in the dungeon that way they can later be populated with assets.
