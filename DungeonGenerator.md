@@ -13,11 +13,11 @@ This is the entry point for the project.  This class has most of the functions t
 |numRandomRooms| int|Number of random rooms spawned during every generation. |
 |maxSize| Vector3|Maximum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [minSize, _**maxSize**_].  Currently, the Y dimension is not properly supported. |
 |minSize| Vector3| Minimum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [_**minSize**_, maxSize].  Currently, the Y dimension is not properly supported.|
-|pathParent| Transform| |
-|hallPrefab| GameObject| |
-|stairsPrefab| GameObject| |
-|stairSpacePrefab| GameObject| |
-|wallPrefab| GameObject| |
+|pathParent| Transform| Parent object under which all hallway assets are placed.|
+|hallPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].HALLWAY.|
+|stairsPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRS.|
+|stairSpacePrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRSPACE.|
+|wallPrefab| GameObject| Prefab spawned during wall placement (both sides should probably be identical).|
 |doorwayPrefab| GameObject| |
 |pillarPrefab| GameObject| |
 |archPrefab| GameObject| |
