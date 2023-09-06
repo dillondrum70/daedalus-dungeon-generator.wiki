@@ -97,7 +97,7 @@ Menu option that opens the editor.
 
 The resulting prefab should have the following hierarchy architecture with dungeon assets under Paths and Rooms:
 
-![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
+![GameObject Structure](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
 
 # Classes
 
