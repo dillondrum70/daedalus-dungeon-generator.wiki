@@ -2,7 +2,7 @@
 
 A public enum of the different directions that A* can move in.  Undefined means that there is no associated direction.
 
-Notice: This enum is located at the top of AStar.cs.
+Notice: This enum is located at the top of `AStar.cs`.
 
 |Name |Value |
 |:---|:---|
