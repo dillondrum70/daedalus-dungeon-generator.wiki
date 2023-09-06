@@ -53,16 +53,16 @@ This is the entry point for the project.  This class has most of the functions t
 |AddRandomHallways(ref List< [[Edge]] > minSpanTree, ref List< [[Edge]] > excluded)|void  | Adds random hallways to the minimum spanning tree referenced by `minSpanTree` from the list of edges excluded from the MST referenced by `excluded`.|
 |ConvertEdgesBackToRooms(List< [[Edge]] > finalMap, ref List<Room> roomList, ref Dictionary<Room, List<Room>> adjacencyList)|void  | Converts `finalMap`, the list of edges in the final dungeon map, into a directed (no duplicate entries) adjacency list by looping over `roomList` (which references `rooms`) and creating new dictionary entries for `adajcencyList` (which references `roomMap`). |
 |CarveHallways(ref Dictionary<Room, List<Room>> adjacencyList)|void  | Runs A* on the `adjacencyList` of rooms to find hallways between said rooms and place hallway prefabs (`hallPrefab`)|
-|PlaceWalls()|void  | |
-|PlacePillar(Vector3Int currentIndex)|void  | |
-|RoomWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | |
-|HallWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | |
-|StairSpaceWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | |
-|StairWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | |
-|EmptyCellWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | |
-|GetStairRotation(Vector3Int lastIndices, Vector3Int currentIndices)|Quaternion  | |
-|GetWallRotation(Vector3Int lastIndices, Vector3Int currentIndices)|Quaternion  | |
-|OnDrawGizmos()|void | |
+|PlaceWalls()|void  | Places wall prefabs, torches, pillars, and other supporting assets.|
+|PlacePillar(Vector3Int currentIndex)|void  | Called within `PlaceWalls()` and places pillars at `currnetIndex`.|
+|RoomWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | Checks to place walls and doorways on a specific space between them if `currentIndex` is a [[CellTypes]].ROOM (i.e. if the adjacent cell at `adjacentIndex` is empty and the cell at `currentIndex` is a room, a wall will be spawned but if `adjacentIndex` is another room, it would not spawn a wall).|
+|HallWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | Checks to place walls and doorways on a specific space between them if `currentIndex` is a [[CellTypes]].HALLLWAY.|
+|StairSpaceWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void | Checks to place walls and doorways on a specific space between them if `currentIndex` is a [[CellTypes]].STAIRSPACE.|
+|StairWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | Checks to place walls and doorways on a specific space between them if `currentIndex` is a [[CellTypes]].WALL.|
+|EmptyCellWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | Checks to place walls and doorways on a specific space between them if `currentIndex` is a [[CellTypes]].NONE.|
+|GetStairRotation(Vector3Int lastIndices, Vector3Int currentIndices)|Quaternion  | Uses the direction between `lastIndices` and `currentIndices` to return a Quaternion defining how a `stairPrefab` should be rotated such that it faces the correct direction.|
+|GetWallRotation(Vector3Int lastIndices, Vector3Int currentIndices)|Quaternion | Uses the direction between `lastIndices` and `currentIndices` to return a Quaternion defining how a `wallPrefab` should be rotated such that it faces the correct direction.|
+|OnDrawGizmos()|void | Draws debug lines between the rooms to display which rooms are connected.|
 
 # Public Methods
 
