@@ -1,6 +1,6 @@
 # Description
 
-A bitflag enum stored underneath [[Dungeon Generator]] that stores options for showing:
+A bitflag enum stored underneath [[DungeonGenerator]] that stores options for showing:
 * Delaunay Tetrahedralization in red
 * the map of all hallways in green
 * and the minimum spanning tree of those hallways in magenta.
