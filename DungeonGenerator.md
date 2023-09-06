@@ -18,10 +18,9 @@ This is the entry point for the project.  This class has most of the functions t
 |stairsPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRS.|
 |stairSpacePrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRSPACE.|
 |wallPrefab| GameObject| Prefab spawned during wall placement (both sides should probably be identical).|
-|doorwayPrefab| GameObject| |
-|pillarPrefab| GameObject| |
-|archPrefab| GameObject| |
-|archPillarPrefab| GameObject| |
+|doorwayPrefab| GameObject| Prefab spawned between wall and hallway cells.|
+|pillarPrefab| GameObject| Prefab spawned on corners of populated cells.|
+|archPrefab| GameObject| Prefab spawned stretching between each pillar connecting them.|
 |wallFaceOutPrefab| GameObject| |
 |noTorchWall| GameObject| |
 |percentEnableLights| float| |
