@@ -10,9 +10,11 @@ This static class holds all the functions and constants for the A* algorithm.
 
 # Public Properties
 
-|Name |Type |Description |
-|:---|:---|:---|
-| | | |
+### Constant
+
+|Name |Type |Value |Description |
+|:---|:---|:---|:--|
+|stairCost |int |5 |Cost for A* to move to a node with stairs (as opposed to + 1 for a normal hallway).  This encourages the algorithm to use stairs only when necessary. |
 
 # Private Methods
 
