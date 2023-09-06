@@ -21,16 +21,16 @@ This project was made as a final project for my AI in Games course at Champlain 
 
 While the project is not actively being worked on, here is a list of features that will be added next:
 
-[ ] Rooms higher than one cell
-[ ] Customization of light placement during generation
-[ ] Combine CellTypes.STAIRS and CellTypes.STAIRSPACE into a single 1 x 2 prefab for a more elegant solution
-[ ] Add 2D Delaunay Triangulation for cases where circumspheres of tetrahedrons become degenerate.  Additionally, handle cases where points of a tetrahedron or triangle lie on the same line (causing degenerate circumspheres for 3D AND degenerate circumcircles for 2D)
-[ ] Add randomly place props within rooms and hallways (configurable)
-[ ] Create JSON files to save data about the dungeon layout instead of prefabs (requires both producing JSON files from dungeon prefab data and parsing them to spawn those objects in)
+[] Rooms higher than one cell
+[] Customization of light placement during generation
+[] Combine CellTypes.STAIRS and CellTypes.STAIRSPACE into a single 1 x 2 prefab for a more elegant solution
+[] Add 2D Delaunay Triangulation for cases where circumspheres of tetrahedrons become degenerate.  Additionally, handle cases where points of a tetrahedron or triangle lie on the same line (causing degenerate circumspheres for 3D AND degenerate circumcircles for 2D)
+[] Add randomly place props within rooms and hallways (configurable)
+[] Create JSON files to save data about the dungeon layout instead of prefabs (requires both producing JSON files from dungeon prefab data and parsing them to spawn those objects in)
 
 Here are a few I've thought of doing but are less likely to happen:
-[ ] Use Wave Function Collapse to place walls, pillars, and other assets
-[ ] Restructure tool to allow for custom rooms that take up multiple cells and have defined entry and exit points that are used during generation (i.e. a great hall with a main door, two doors on the first floor to the right and left, and one door on the second floor at the top of a flight of stairs)
+[] Use Wave Function Collapse to place walls, pillars, and other assets
+[] Restructure tool to allow for custom rooms that take up multiple cells and have defined entry and exit points that are used during generation (i.e. a great hall with a main door, two doors on the first floor to the right and left, and one door on the second floor at the top of a flight of stairs)
 
 # Design
 
