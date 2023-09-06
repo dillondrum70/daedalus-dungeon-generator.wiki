@@ -22,8 +22,8 @@ Represents a room used in the [[AStarNode]] and [[DungeonGenerator]]
 |Name|Return Type|Description|
 |:---|:---|:---|
 |CalculateCenter() |void |Sets the center of the room by averaging the positions of all the cells. |
-|HasAdjacentCell(Vector3Int index) |bool |If one of the cells in the room is next to the passed index, return true. |
-|HasLevelAdjacentCell(Vector3Int index, out Cell adjacentCell) |bool | |
-|ContainsIndex(Vector3Int index, out Cell outCell) |bool | |
-|ClosestValidStartCell(Vector3 goalIndex, Grid grid) |Vector3Int | |
-|Equals(Room other) |bool | |
+|HasAdjacentCell(Vector3Int index) |bool |If one of the cells in the room is next to the passed index, return true.  This works vertically as well. |
+|HasLevelAdjacentCell(Vector3Int index, out Cell adjacentCell) |bool |If one of the cells in the room is next to the passed index AND on the same Y level as the passed index, return true. |
+|ContainsIndex(Vector3Int index, out Cell outCell) |bool |Returns true if one of the cells in the room matches the passed index and returns that cell as an out parameter `outCell`. |
+|ClosestValidStartCell(Vector3 goalIndex, Grid grid) |Vector3Int |Returns the indices of the closest cell in the room to the goal index that has an open side (one that A* can pathfind towards and is not taken up by another hallway). |
+|Equals(Room other) |bool |Returns whether passed room is equal to this room. |
