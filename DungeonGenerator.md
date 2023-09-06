@@ -21,15 +21,15 @@ This is the entry point for the project.  This class has most of the functions t
 |doorwayPrefab| GameObject| Prefab spawned between wall and hallway cells.|
 |pillarPrefab| GameObject| Prefab spawned on corners of populated cells.|
 |archPrefab| GameObject| Prefab spawned stretching between each pillar connecting them.|
-|percentEnableLights| float| |
-|displayAlgorithmTime| bool| |
-|extraHallwaysFactor| float| |
-|rooms| List<[[Room]]>| |
-|tetrahedrons| List<[[Tetrahedron]]>| |
-|superTetrahedron| [[Tetrahedron]]| |
-|totalEdges| Dictionary<Vector3, List<[[Edge]]>>| |
-|minAlgorithm| [[MinimumSpanningTree]]| |
-|roomMap| Dictionary<[[Room]], List<[[Room]]>>| |
+|percentEnableLights| float| The percentage chance that a light will be enable when a wall is spawned.  Normalized [0, 1].|
+|displayAlgorithmTime| bool| Whether or not algorithm time is displayed in console after finishing generation.|
+|extraHallwaysFactor| float| Percentage of hallways excluded from the minimum spanning tree that will be added back to the map to add extra routes.  Normalized [0, 1]|
+|rooms| List<[[Room]]>| List containing all rooms in the dungeon.|
+|tetrahedrons| List<[[Tetrahedron]]>| List containing all tetrahedrons created during Delaunay Tetrahedralization.|
+|superTetrahedron| [[Tetrahedron]]| The super triangle that encompasses the entire dungeon.|
+|totalEdges| Dictionary<Vector3, List<[[Edge]]>>| Dictionary containing an adjacency list of edges with the keys being Vector3 points that the edges connect to.  Each point key is the center of a room and each each edge represents a hallway.  Duplicates are not included.|
+|minAlgorithm| [[MinimumSpanningTree]]| Reference to a minimum spanning tree class object.|
+|roomMap| Dictionary<[[Room]], List<[[Room]]>>| Dictionary containing an adjacency list of all rooms.  This list is of a directed graph so there are no duplicates (i.e. room 4 can have the value for room 5 but room 5 can not have room 4 in its list as long as that is true).|
 
 # Public Properties
 
