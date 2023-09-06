@@ -8,6 +8,8 @@ This is the entry point for the project.  This class has most of the functions t
 |:---|:---|:---|
 |grid| [[Grid]]|Stores the reference to the grid component. |
 |dungeonParent|Transform| Parent transform under which all prefabs spawned during generation.  This is also the prefab saved with the Editor Tool. |
+|displayAlgorithmTime| bool| Whether or not algorithm time is displayed in console after finishing generation.|
+|debugMode| [[DebugMode]]| Stores current debug setting for what lines are drawn in `OnDrawGizmos`.|
 |room| GameObject|This is the room spawned in grid cells marked by [[CellTypes]].ROOM. |
 |roomParent| Transform|This is the transform parent under which room prefabs, walls, and pillars are spawned. |
 |numRandomRooms| int|Number of random rooms spawned during every generation. |
@@ -22,7 +24,6 @@ This is the entry point for the project.  This class has most of the functions t
 |pillarPrefab| GameObject| Prefab spawned on corners of populated cells.|
 |archPrefab| GameObject| Prefab spawned stretching between each pillar connecting them.|
 |percentEnableLights| float| The percentage chance that a light will be enable when a wall is spawned.  Normalized [0, 1].|
-|displayAlgorithmTime| bool| Whether or not algorithm time is displayed in console after finishing generation.|
 |extraHallwaysFactor| float| Percentage of hallways excluded from the minimum spanning tree that will be added back to the map to add extra routes.  Normalized [0, 1]|
 |rooms| List<[[Room]]>| List containing all rooms in the dungeon.|
 |tetrahedrons| List<[[Tetrahedron]]>| List containing all tetrahedrons created during Delaunay Tetrahedralization.|
