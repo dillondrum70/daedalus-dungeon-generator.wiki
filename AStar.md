@@ -33,4 +33,4 @@ This static class holds all the functions and constants for the A* algorithm.
 
 |Name |Return Type |Description |
 |:---|:---|:---|
-| | | |
+|Run(Vector3Int startIndex, Vector3Int goalIndex, [[Room]] goalRoom, Grid grid) |Stack<AStarNode> |Main function that runs A* on a grid given a `startIndex`, `goalIndex`, `goalRoom` (to remove the need for looking up the room later when checking equality), and `grid` which has all these cells so we can mark them with [[CellTypes]] and see what is already in those cells.  The function returns a stack of [[AStarNode]]s that represents the final path from `startIndex` to `goalIndex`. |
