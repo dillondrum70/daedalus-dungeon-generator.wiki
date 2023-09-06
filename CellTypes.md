@@ -1,6 +1,6 @@
 # Description
 
-An enum of different types of cells.  This is used to mark the cell as a certain room, hallway, or other type of cell.  Once marked, a cell may be treated differently during the placement of assets.
+A public enum of different types of cells.  This is used to mark the cell as a certain room, hallway, or other type of cell.  Once marked, a cell may be treated differently during the placement of assets.
 
 |Name |Value |Description |
 |:---|:---|:---|
