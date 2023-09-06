@@ -121,6 +121,7 @@ The resulting prefab should have the following hierarchy architecture with dunge
 ### Runtime
 
 * [[DungeonGenerator]] <- Entry point for the project
+  * [[DebugMode]]
 
 * [[Room]]
 
