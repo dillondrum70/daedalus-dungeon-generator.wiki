@@ -1,6 +1,6 @@
 # Description
 
-This class holds all the functions and constants for the A* algorithm.
+This static class holds all the functions and constants for the A* algorithm.
 
 # Private Properties
 
