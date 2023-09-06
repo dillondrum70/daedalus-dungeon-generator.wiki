@@ -1,6 +1,7 @@
 ### Runtime
 
 * [[DungeonGenerator]] <- Entry point for the project
+  * [[DebugMode]]
 
 * [[Room]]
 
