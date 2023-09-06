@@ -14,11 +14,11 @@ This static class holds all the functions and constants for the A* algorithm.
 
 |Name |Type |Description |
 |:---|:---|:---|
-|constNorth |Vector3Int| Stores Vector3Int.forward, the direction of north this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
-|constSouth |Vector3Int| Stores -Vector3Int.forward, the direction of south this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
-|constEast |Vector3Int| Stores Vector3Int.right, the direction of east this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
-|constWest |Vector3Int| Stores -Vector3Int.right, the direction of west this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
-|constUndefined |Vector3Int| Stores Vector3Int.zero, which is no direction because (naturally) an undefined direction will have no direction.  Not const because Vector3Int's can not be const.|
+|constNorth |Vector3Int| Stores `Vector3Int.forward`, the direction of north this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
+|constSouth |Vector3Int| Stores `-Vector3Int.forward`, the direction of south this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
+|constEast |Vector3Int| Stores `Vector3Int.right`, the direction of east this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
+|constWest |Vector3Int| Stores `-Vector3Int.right`, the direction of west this algorithm uses in worldspace.  Not const because Vector3Int's can not be const.|
+|constUndefined |Vector3Int| Stores `Vector3Int.zero`, which is no direction because (naturally) an undefined direction will have no direction.  Not const because Vector3Int's can not be const.|
 
 ### Constant
 
