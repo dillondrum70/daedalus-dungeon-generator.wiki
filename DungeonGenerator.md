@@ -21,8 +21,6 @@ This is the entry point for the project.  This class has most of the functions t
 |doorwayPrefab| GameObject| Prefab spawned between wall and hallway cells.|
 |pillarPrefab| GameObject| Prefab spawned on corners of populated cells.|
 |archPrefab| GameObject| Prefab spawned stretching between each pillar connecting them.|
-|wallFaceOutPrefab| GameObject| |
-|noTorchWall| GameObject| |
 |percentEnableLights| float| |
 |displayAlgorithmTime| bool| |
 |extraHallwaysFactor| float| |
