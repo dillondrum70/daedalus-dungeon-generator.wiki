@@ -11,8 +11,8 @@ This is the entry point for the project.  This class has most of the functions t
 |room| GameObject|This is the room spawned in grid cells marked by [[CellTypes]].ROOM. |
 |roomParent| Transform|This is the transform parent under which room prefabs, walls, and pillars are spawned. |
 |numRandomRooms| int|Number of random rooms spawned during every generation. |
-|maxSize| Vector3|Maximum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [minSize, _**maxSize**_].  Currently, the Y dimension is not properly supported. |
-|minSize| Vector3| Minimum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [_**minSize**_, maxSize].  Currently, the Y dimension is not properly supported.|
+|maxSize| Vector3|Maximum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [`minSize`, `_**maxSize**_`].  Currently, the Y dimension is not properly supported. |
+|minSize| Vector3| Minimum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [`_**minSize**_`, `maxSize`].  Currently, the Y dimension is not properly supported.|
 |pathParent| Transform| Parent object under which all hallway assets are placed.|
 |hallPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].HALLWAY.|
 |stairsPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRS.|
@@ -37,8 +37,8 @@ This is the entry point for the project.  This class has most of the functions t
 |:---|:---|:---|
 |cellDimensions| Vector3 | Dimensions of a singular cell in Unity units.  Width, Height, and Depth respectively in X, Y, and Z components.|
 |gridDimensions| Vector3 | Dimensions of the entire grid in terms of cells.  Width, Height, and Depth respectively in X, Y, and Z components.|
-|onDungeonClear| UnityEvent | Event that handles external functions at the beginning of Clear()|
-|onDungeonGenerate| UnityEvent | Event that handles external functions at the end of Generate()|
+|onDungeonClear| UnityEvent | Event that handles external functions at the beginning of `Clear()`.|
+|onDungeonGenerate| UnityEvent | Event that handles external functions at the end of `Generate()`.|
 
 # Private Methods
 
@@ -51,8 +51,8 @@ This is the entry point for the project.  This class has most of the functions t
 |GenerateRandomRooms()|void  | Determines random spaces in grid to place room then instantiates roomPrefab in each cell and adds it to the list of rooms.|
 |CreateConnectedMap(ref Dictionary<Vector3, List<Edge>> edgeMap, ref List<Room> roomList)|void  | Uses Delaunay Tetrahedralization to create a map with good flow that is stored in the dictionary referenced by `edgeMap` (which would be `totalEdges`).  The points come from the centers of the rooms referenced by `roomList` (which would be `rooms`)|
 |AddRandomHallways(ref List< [[Edge]] > minSpanTree, ref List< [[Edge]] > excluded)|void  | Adds random hallways to the minimum spanning tree referenced by `minSpanTree` from the list of edges excluded from the MST referenced by `excluded`.|
-|ConvertEdgesBackToRooms(List< [[Edge]] > finalMap, ref List<Room> roomList, ref Dictionary<Room, List<Room>> adjacencyList)|void  | Converts `finalMap`, the list of edges in the final dungeon map, into an adjacency list by looping over `roomList` (which references `rooms`) and creating new dictionary entries for `adajcencyList` (which references `roomMap`). |
-|CarveHallways()|void  | |
+|ConvertEdgesBackToRooms(List< [[Edge]] > finalMap, ref List<Room> roomList, ref Dictionary<Room, List<Room>> adjacencyList)|void  | Converts `finalMap`, the list of edges in the final dungeon map, into a directed (no duplicate entries) adjacency list by looping over `roomList` (which references `rooms`) and creating new dictionary entries for `adajcencyList` (which references `roomMap`). |
+|CarveHallways(ref Dictionary<Room, List<Room>> adjacencyList)|void  | Runs A* on the `adjacencyList` of rooms to find hallways between said rooms and place hallway prefabs (`hallPrefab`)|
 |PlaceWalls()|void  | |
 |PlacePillar(Vector3Int currentIndex)|void  | |
 |RoomWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | |
@@ -68,5 +68,5 @@ This is the entry point for the project.  This class has most of the functions t
 
 |Name|Return Type|Description|
 |:---|:---|:---|
-|void|Clear() | Delete the current dungeon, call Setup(), and reinitialize most of the DungeonGenerator data structures to prepare for another Generate().|
+|void|Clear() | Delete the current dungeon, call `Setup()`, and reinitialize most of the [[DungeonGenerator]] data structures to prepare for another Generate().|
 |void|Generate() | Executes the steps outline in [[Process]] using private members.  Prints debug log for duration of algorithm.|
