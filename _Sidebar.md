@@ -8,4 +8,4 @@
 
 ## [[Editor Tool]]
 
-## [[Classes]]
+## [[Classes, Structs, and Enums]]
