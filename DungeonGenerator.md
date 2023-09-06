@@ -44,14 +44,14 @@ This is the entry point for the project.  This class has most of the functions t
 
 |Name|Return Type|Description|
 |:---|:---|:---|
-|Start()|void  | |
-|OnDestroy()|void  | |
-|Setup()|void  | |
-|AlwaysDestroy(UnityEngine.Object obj)|void  | |
-|GenerateRandomRooms()|void  | |
-|CreateConnectedMap()|void  | |
-|AddRandomHallways(ref List< [[Edge]] > minSpanTree, ref List< [[Edge]] > excluded)|void  | |
-|ConvertEdgesBackToRooms(List< [[Edge]] > finalMap)|void  | |
+|Start()|void  | Calls Setup().|
+|OnDestroy()|void  | Calls Clear(), cleans up any remaining dungeon assests.|
+|Setup()|void  | Gets reference to Grid component and finds or sets up the structure of game objects with dungeonParent and roomParent/pathParent as children of dungeonParent.|
+|AlwaysDestroy(UnityEngine.Object obj)|void  | A custom destroy method for the given `obj` that will destroy a game object with Destroy in play mode and DestroyImmediate in editor.|
+|GenerateRandomRooms()|void  | Determines random spaces in grid to place room then instantiates roomPrefab in each cell and adds it to the list of rooms.|
+|CreateConnectedMap(ref Dictionary<Vector3, List<Edge>> edgeMap, ref List<Room> roomList)|void  | Uses Delaunay Tetrahedralization to create a map with good flow that is stored in the dictionary referenced by `edgeMap` (which would be `totalEdges`).  The points come from the centers of the rooms referenced by `roomList` (which would be `rooms`)|
+|AddRandomHallways(ref List< [[Edge]] > minSpanTree, ref List< [[Edge]] > excluded)|void  | Adds random hallways to the minimum spanning tree referenced by `minSpanTree` from the list of edges excluded from the MST referenced by `excluded`.|
+|ConvertEdgesBackToRooms(List< [[Edge]] > finalMap, ref List<Room> roomList, ref Dictionary<Room, List<Room>> adjacencyList)|void  | Converts `finalMap`, the list of edges in the final dungeon map, into an adjacency list by looping over `roomList` (which references `rooms`) and creating new dictionary entries for `adajcencyList` (which references `roomMap`). |
 |CarveHallways()|void  | |
 |PlaceWalls()|void  | |
 |PlacePillar(Vector3Int currentIndex)|void  | |
