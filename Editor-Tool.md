@@ -1,10 +1,10 @@
 The Editor Tool is used to run the generator in the editor, clear the generated dungeon, and save the generated dungeon to a new prefab file at a given location with a given name.
 
-![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/2c0a2a7c-3030-48b5-82e5-01ca9b25f811)
+![Menu Location](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/2c0a2a7c-3030-48b5-82e5-01ca9b25f811)
 
 Menu option that opens the editor.
 
-![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/8a156546-1d98-4efc-9533-5305a531a3a1)
+![Editor Window](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/8a156546-1d98-4efc-9533-5305a531a3a1)
 
 * Run Generator - Runs the 3D dungeon generator in editor or in play mode, runs DungeonGenerator.Generate()
 * Clear Dungeon - Clears all memory from the dungeon component, runs DungeonGenerator.Clear()
@@ -16,4 +16,4 @@ Menu option that opens the editor.
 
 The resulting prefab should have the following hierarchy architecture with dungeon assets under Paths and Rooms:
 
-![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
+![GameObject Structure](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
