@@ -45,8 +45,6 @@ This is the entry point for the project.  This class has most of the functions t
 
 |Name|Return Type|Description|
 |:---|:---|:---|
-|Start()|void  | Calls Setup().|
-|OnDestroy()|void  | Calls Clear(), cleans up any remaining dungeon assests.|
 |Setup()|void  | Gets reference to Grid component and finds or sets up the structure of game objects with dungeonParent and roomParent/pathParent as children of dungeonParent.|
 |AlwaysDestroy(UnityEngine.Object obj)|void  | A custom destroy method for the given `obj` that will destroy a game object with Destroy in play mode and DestroyImmediate in editor.|
 |GenerateRandomRooms()|void  | Determines random spaces in grid to place room then instantiates roomPrefab in each cell and adds it to the list of rooms.|
@@ -63,7 +61,6 @@ This is the entry point for the project.  This class has most of the functions t
 |EmptyCellWall(Vector3Int currentIndex, Vector3Int adjacentIndex)|void  | Checks to place walls and doorways on a specific space between them if `currentIndex` is a [[CellTypes]].NONE.|
 |GetStairRotation(Vector3Int lastIndices, Vector3Int currentIndices)|Quaternion  | Uses the direction between `lastIndices` and `currentIndices` to return a Quaternion defining how a `stairPrefab` should be rotated such that it faces the correct direction.|
 |GetWallRotation(Vector3Int lastIndices, Vector3Int currentIndices)|Quaternion | Uses the direction between `lastIndices` and `currentIndices` to return a Quaternion defining how a `wallPrefab` should be rotated such that it faces the correct direction.|
-|OnDrawGizmos()|void | Draws debug lines between the rooms to display which rooms are connected.|
 
 # Public Methods
 
@@ -71,3 +68,11 @@ This is the entry point for the project.  This class has most of the functions t
 |:---|:---|:---|
 |void|Clear() | Delete the current dungeon, call `Setup()`, and reinitialize most of the [[DungeonGenerator]] data structures to prepare for another Generate().|
 |void|Generate() | Executes the steps outline in [[Process]] using private members.  Prints debug log for duration of algorithm.|
+
+# Private Methods
+
+|Name|Return Type|Description|
+|:---|:---|:---|
+|Start()|void  | Calls Setup().|
+|OnDestroy()|void  | Calls Clear(), cleans up any remaining dungeon assests.|
+|OnDrawGizmos()|void | Draws debug lines between the rooms to display which rooms are connected.|
