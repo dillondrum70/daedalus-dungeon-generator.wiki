@@ -22,10 +22,6 @@ This class stores data defining a triangle with three points.  It also contains 
 |pointC |Vector3  |Third point in triangle. |
 |circumCircle |[[Circumcircle]] |Defines the circumcircle on which all three points of this triangle lie. |
 
-# Private Methods
-
-
-
 # Public Methods
 
 |Name |Return Type |Description |
@@ -34,6 +30,13 @@ This class stores data defining a triangle with three points.  It also contains 
 |GetEdges() |[[Edge]][] |Creates an array of edges using the points that make up the triangle. |
 |ContainsEdge([[Edge]] edge) |bool |Checks if the triangle contains the given edge. |
 |DrawGizmos() |void |Called within `OnDrawGizmos()` in components for debugging purposes.  Draws the triangle's edges. |
+
+# Overloads
+
+|Name |Return Type |Description |
+|:---|:---|:---|
+|Equals(Triangle t) |bool |Overload for Equals function that uses == operator. |
+|GetHashCode() |int |Gets the bitwise XOR of the points in the triangle. |
 
 # Operators
 
