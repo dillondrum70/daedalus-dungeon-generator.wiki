@@ -4,12 +4,6 @@ This static class holds all the functions and constants for the A* algorithm.
 
 # Private Properties
 
-|Name |Type |Description |
-|:---|:---|:---|
-| | | |
-
-# Public Properties
-
 ### Static
 
 |Name |Type |Description |
@@ -22,6 +16,18 @@ This static class holds all the functions and constants for the A* algorithm.
 |Name |Type |Value |Description |
 |:---|:---|:---|:---|
 |stairCost |int |5 |Cost for A* to move to a node with stairs (as opposed to + 1 for a normal hallway).  This encourages the algorithm to use stairs only when necessary. |
+
+# Public Properties
+
+### Static
+
+|Name |Type |Description |
+|:---|:---|:---|
+|constNorth |Vector3Int |Stores the value `Vector3Int.forward` which is the north value in worldspace for this project.  Property is not const because Vector3Int can not be const. |
+|constSouth |Vector3Int |Stores the value `-Vector3Int.forward` which is the south value in worldspace for this project.  Property is not const because Vector3Int can not be const. |
+|constEast |Vector3Int |Stores the value `Vector3Int.right` which is the east value in worldspace for this project.  Property is not const because Vector3Int can not be const. |
+|constWest |Vector3Int |Stores the value `-Vector3Int.right` which is the west value in worldspace for this project.  Property is not const because Vector3Int can not be const.  |
+|constUndefined |Vector3Int |Stores the value `Vector3Int.zero` which is the undefined value in worldspace for this project which is no direction because an undefined direction would be no direction.  Property is not const because Vector3Int can not be const. |
 
 # Private Methods
 
