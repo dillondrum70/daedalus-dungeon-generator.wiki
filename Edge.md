@@ -2,12 +2,6 @@
 
 This class represents an edge of a triangle, tetrahedron, or other shape and is mainly characterized by two points that describe a line between them.
 
-# Constructors
-
-|Name |Description |
-|:---|:---|
-|Edge(Vector3 newPointA, Vector3 newPointB) |Constructor that takes in points. |
-
 # Private Properties
 
 |Name |Type |Description |
@@ -20,6 +14,12 @@ This class represents an edge of a triangle, tetrahedron, or other shape and is 
 |:---|:---|:---|
 |pointA |Vector3 |First point in Edge. |
 |pointB |Vector3 |Second point in Edge. |
+
+# Constructors
+
+|Name |Description |
+|:---|:---|
+|Edge(Vector3 newPointA, Vector3 newPointB) |Constructor that takes in points. |
 
 # Public Methods
 
