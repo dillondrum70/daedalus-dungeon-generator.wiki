@@ -12,6 +12,12 @@ This class stores data defining a triangle with three points.  It also contains 
 |pointC |Vector3  |Third point in triangle. |
 |circumCircle |[[Circumcircle]] |Defines the circumcircle on which all three points of this triangle lie. |
 
+# Constructors
+
+|Name |Description |
+|:---|:---|
+|Triangle(Vector3 newPointA, Vector3 newPointB, Vector3 newPointC) |Constructor for the class that takes in three points and calculates the circumcircle's center. |
+
 # Public Methods
 
 |Name |Return Type |Description |
