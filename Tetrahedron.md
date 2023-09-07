@@ -13,9 +13,15 @@ This class contains four points that describe a tetrahedron which is made up of 
 |pointD |Vector3 | Fourth point in tetrahedron. |
 |circumSphere |[[Circumsphere]] |The circumsphere of the current tetrahedron on which all four points lie. |
 
+# Constructors
+
+|Name |Description |
+|:---|:---|
+|
+
 # Public Methods
 
-|Name |Type |Description |
+|Name |Return Type |Description |
 |:---|:---|:---|
 |
 
