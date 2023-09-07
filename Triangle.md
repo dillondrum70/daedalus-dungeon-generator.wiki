@@ -6,7 +6,7 @@ This class stores data defining a triangle with three points.  It also contains 
 
 |Name |Description |
 |:---|:---|
-|Triangle(Vector3 newPointA, Vector3 newPointB, Vector3 newPointC) |Constructor for the class that takes in three points. |
+|Triangle(Vector3 newPointA, Vector3 newPointB, Vector3 newPointC) |Constructor for the class that takes in three points and calculates the circumcircle's center. |
 
 # Private Properties
 
@@ -28,3 +28,16 @@ This class stores data defining a triangle with three points.  It also contains 
 
 # Public Methods
 
+|Name |Return Type |Description |
+|:---|:---|:---|
+|CircumcircleContainsPoint(Vector3 point) |bool |Tests whether or not the given point is within the circumcircle of this triangle. |
+|GetEdges() |[[Edge]][] |Creates an array of edges using the points that make up the triangle. |
+|ContainsEdge([[Edge]] edge) |bool |Checks if the triangle contains the given edge. |
+|DrawGizmos() |void |Called within `OnDrawGizmos()` in components for debugging purposes.  Draws the triangle's edges. |
+
+# Operators
+
+|Name |Return Type |Description |
+|:---|:---|:---|
+|operator ==(Triangle lhs, Triangle rhs) |bool |Tests the equivalence of points, which points are in which variables (i.e. pointA vs pointB) does not matter as long as the same three points are contained in each triangle in some form. |
+|operator !=(Triangle lhs, Triangle rhs) |bool | The inverse of the == operator. |
