@@ -10,19 +10,19 @@ This is the entry point for the project.  This class has most of the functions t
 |dungeonParent|Transform| Parent transform under which all prefabs spawned during generation.  This is also the prefab saved with the Editor Tool. |
 |displayAlgorithmTime| bool| Whether or not algorithm time is displayed in console after finishing generation.|
 |debugMode| [[DebugMode]]| Stores current debug setting for what lines are drawn in `OnDrawGizmos`.|
-|room| GameObject|This is the room spawned in grid cells marked by [[CellTypes]].ROOM. |
+|room| GameObject|This is the room spawned in grid cells marked by [[CellTypes]].ROOM.  Everything inside this prefab should fit within a 1x1 unity unit cube. |
 |roomParent| Transform|This is the transform parent under which room prefabs, walls, and pillars are spawned. |
 |numRandomRooms| int|Number of random rooms spawned during every generation. |
 |maxSize| Vector3|Maximum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [`minSize`, `maxSize`].  Currently, the Y dimension is not properly supported. |
 |minSize| Vector3| Minimum size in cells that the rooms can be randomized between in all three dimensions.  Random range is [`minSize`, `maxSize`].  Currently, the Y dimension is not properly supported.|
 |pathParent| Transform| Parent object under which all hallway assets are placed.|
-|hallPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].HALLWAY.|
-|stairsPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRS.|
-|stairSpacePrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRSPACE.|
-|wallPrefab| GameObject| Prefab spawned during wall placement (both sides should probably be identical).|
-|doorwayPrefab| GameObject| Prefab spawned between wall and hallway cells.|
-|pillarPrefab| GameObject| Prefab spawned on corners of populated cells.|
-|archPrefab| GameObject| Prefab spawned stretching between each pillar connecting them.|
+|hallPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].HALLWAY.  Everything inside this prefab should fit within a 1x1 unity unit cube. |
+|stairsPrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRS.  Everything inside this prefab should fit within a 1x1 unity unit cube. |
+|stairSpacePrefab| GameObject| Prefab spawned in cells marked by [[CellTypes]].STAIRSPACE.  Everything inside this prefab should fit within a 1x1 unity unit cube. |
+|wallPrefab| GameObject| Prefab spawned during wall placement (both sides should probably be identical).  Everything inside this prefab should fit within a 1x1 unity unit cube. |
+|doorwayPrefab| GameObject| Prefab spawned between wall and hallway cells.  Everything inside this prefab should fit within a 1x1 unity unit cube. |
+|pillarPrefab| GameObject| Prefab spawned on corners of populated cells.  Everything in this prefab should be scaled to the same size as `roomPrefab`, `hallPrefab`, etc. |
+|archPrefab| GameObject| Prefab spawned stretching between each pillar connecting them.  Everything in this prefab should be scaled to the same size as `roomPrefab`, `hallPrefab`, etc. |
 |percentEnableLights| float| The percentage chance that a light will be enable when a wall is spawned.  Normalized [0, 1].|
 |extraHallwaysFactor| float| Percentage of hallways excluded from the minimum spanning tree that will be added back to the map to add extra routes.  Normalized [0, 1]|
 |rooms| List<[[Room]]>| List containing all rooms in the dungeon.|
