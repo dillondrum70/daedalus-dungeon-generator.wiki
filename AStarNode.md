@@ -20,6 +20,12 @@
 |:---|:---|:---|
 |AStarNode(Vector3Int valIndices, float valG, float valH, [[AStarNode]] valParent = null, [[CellTypes]] valType = [[CellTypes]].HALLWAY) |- |Constructor for nodes that takes input for all of the values except it calculates `f`.|
 
+# Overloads
+
+|Name |Return Type |Description |
+|:---|:---|:---|
+|CompareTo(AStarNode other) |int |Compares two nodes using == operator. |
+
 # Operators
 
 |Name |Return Type |Description |
