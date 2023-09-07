@@ -17,16 +17,16 @@ This class contains four points that describe a tetrahedron which is made up of 
 
 |Name |Description |
 |:---|:---|
-|
+|Tetrahedron(Vector3 newPointA, Vector3 newPointB, Vector3 newPointC, Vector3 newPointD) |Sets points within class as the passed points. |
 
 # Public Methods
 
 |Name |Return Type |Description |
 |:---|:---|:---|
-|
-
-# Overloads
-
-
-
-# Operators
+|CircumsphereContainsPoint(Vector3 point) |bool |Checks if circumsphere contains the supplied point. |
+|GetEdges() |[[Edge]] |Creates an array of edges from vertices. |
+|ContainsEdge([[Edge]] edge) |bool |Check if edge is in tetrahedron by constructing edges from vertices. |
+|GetTriangles() |[[Triangle]][]| Creates an array of triangles from vertices. |
+|ContainsTriangle([[Triangle]] tri) |bool |Checks if tetrahedron contains triangle. |
+|ContainsVertex(Vector3 vert) |bool |Checks if any of the vertices of the tetrahedron match the passed point. |
+|DrawGizmos() |void |Draws tetrahedron when called from a components `OnDrawGizmos()` function. |
