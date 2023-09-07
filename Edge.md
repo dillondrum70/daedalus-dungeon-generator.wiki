@@ -25,7 +25,6 @@ This class represents an edge of a triangle, tetrahedron, or other shape and is 
 
 |Name |Return Type |Description |
 |:---|:---|:---|
-|Edge(Vector3 newPointA, Vector3 newPointB) |- |Constructor that takes in points. |
 |SqrLength() |float |Returns the sqrMagnitude of the edge. |
 |Length() |float |Returns the flat disatance between both points in the edge. |
 
