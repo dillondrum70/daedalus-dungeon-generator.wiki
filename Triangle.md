@@ -8,10 +8,6 @@ This class stores data defining a triangle with three points.  It also contains 
 |:---|:---|
 |Triangle(Vector3 newPointA, Vector3 newPointB, Vector3 newPointC) |Constructor for the class that takes in three points and calculates the circumcircle's center. |
 
-# Private Properties
-
-
-
 # Public Properties
 
 |Name |Type |Description |
