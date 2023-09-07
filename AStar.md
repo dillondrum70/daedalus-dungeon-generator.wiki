@@ -15,7 +15,7 @@ This static class holds all the functions and constants for the A* algorithm.
 |Name |Type |Description |
 |:---|:---|:---|
 |open |PriorityQueue< [[AStarNode]] >| The list of open nodes that have not been fully explored.|
-|cloase |PriorityQueue< [[AStarNode]] >| The list of closed nodes that have been fully explored.  Uses a priority queue because it is easier to access elements by index when using the [] operator overload.|
+|close |PriorityQueue< [[AStarNode]] >| The list of closed nodes that have been fully explored.  Uses a priority queue because it is easier to access elements by index when using the [] operator overload.|
 
 ### Constant
 
@@ -25,17 +25,20 @@ This static class holds all the functions and constants for the A* algorithm.
 
 # Private Methods
 
-|Name |Return Type |Description |
-|:---|:---|:---|
-| | | |
-
-# Public Methods
+### Static
 
 |Name |Return Type |Description |
 |:---|:---|:---|
-|Run(Vector3Int startIndex, Vector3Int goalIndex, [[Room]] goalRoom, Grid grid) |Stack< [[AStarNode]] > |Main function that runs A* on a grid given a `startIndex`, `goalIndex`, `goalRoom` (to remove the need for looking up the room later when checking equality), and `grid` which has all these cells so we can mark them with [[CellTypes]] and see what is already in those cells.  The function returns a stack of [[AStarNode]]s that represents the final path from `startIndex` to `goalIndex`. |
 |FindH(Vector3Int currentIndex, Vector3Int goalIndex) |float |Calculates the F value of the `currentIndex` to the `goalIndex` using Manhattan Distance. |
 |CheckCell(AStarNode current, Vector3Int nextIndex, Vector3Int goalIndex, Room goalRoom, Grid grid) |Stack< [[AStarNode]] > |Check if we've reached the end of the A* path and return a solution.  Otherwise, add relevant nodes to `open` and run visiting steps. |
 |TraceBackPath([[AStarNode]] adjecentEnd) |Stack< [[AStarNode]] > |Loops through parents of subsequent AStarNodes to trace the path back to the start starting at the node adjacent to the start node. |
 |IndexInPath(Vector3Int index, [[AStarNode]] currentNode) |bool |Checks if the index of a grid cell is in the path.  Returns true if so. |
 |DirectionCameFrom(Vector3Int parentIndices, Vector3Int currentIndices) |Vector3Int |Returns the direction the current path just came from based on the `parentIndices` and `currentIndices`.  This only works for cardinal directions and not vertically or diagonally.  The main use case is to prevent overlap of cells going backwards at the top of staircases. |
+
+# Public Methods
+
+### Static
+
+|Name |Return Type |Description |
+|:---|:---|:---|
+|Run(Vector3Int startIndex, Vector3Int goalIndex, [[Room]] goalRoom, Grid grid) |Stack< [[AStarNode]] > |Main function that runs A* on a grid given a `startIndex`, `goalIndex`, `goalRoom` (to remove the need for looking up the room later when checking equality), and `grid` which has all these cells so we can mark them with [[CellTypes]] and see what is already in those cells.  The function returns a stack of [[AStarNode]]s that represents the final path from `startIndex` to `goalIndex`. |
