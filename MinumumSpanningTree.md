@@ -16,4 +16,4 @@ This is a static class that can be used to find the minimum spanning tree of a l
 
 |Name |Return Type |Description |
 |:---|:---|:---|
-|Visit(Vector3 v, HashSet<Vector3> visited, Dictionary<Vector3, List< [[Edge]] >> adjacencyList, PriorityQueue< [[Edge]] > frontier) |void |Visits a node during minimum spanning tree and pushes new ones to the frontier.  `v` is the point as a key in `adjacencyList` that is being visited.  `visited` is the hased set of rooms that have been visited represented by their centers.  `frontier` is the frontier being used in `DerriveMST(...)`.
+|Visit(Vector3 v, HashSet<Vector3> visited, Dictionary<Vector3, List< [[Edge]] >> adjacencyList, PriorityQueue< [[Edge]] > frontier) |void |Visits a node during minimum spanning tree and pushes new ones to the frontier.  `v` is the point (center of a room) used as a key in `adjacencyList` that is being visited.  `visited` is the hased set of rooms that have been visited represented by their centers.  `frontier` is the frontier being used in `DerriveMST(...)`.
