@@ -69,7 +69,7 @@ This is the entry point for the project.  This class has most of the functions t
 |void|Clear() | Delete the current dungeon, call `Setup()`, and reinitialize most of the [[DungeonGenerator]] data structures to prepare for another Generate().|
 |void|Generate() | Executes the steps outline in [[Process]] using private members.  Prints debug log for duration of algorithm.|
 
-# Private Methods
+# Overloads
 
 |Name|Return Type|Description|
 |:---|:---|:---|
