@@ -1,3 +1,5 @@
+_Implements `IEquatable< [[Edge]] >` and `IComparable< [[Edge]] >`_
+
 # Description
 
 This static class is used to execute Delaunay Tetrahedralization on a list of points.
