@@ -34,7 +34,7 @@ Defines a three dimensional grid of [[Cell]]s and has functionality to convert d
 |IsCellEmpty(Vector3Int index) |bool |Checks if the cell contains something other than [[CellTypes]].NONE. |
 |NotAdjacentToFilledRoom(Vector3Int index, [[Room]] room) |bool |Checks if the index is adjacent to a room that is not empty. |
 
-# Overloads
+# Overrides
 
 |Name |Return Type |Descriptions |
 |:---|:---|:---|
