@@ -19,7 +19,13 @@ The editor window in which the [[Editor Tool]] and its logic resides.  Only acce
 
 |Name |Return Type |Description |
 |:---|:---|:---|
-|
+|SavePrefab() |void |Saves `dungeonParent` game object and its parents to a prefab. |
+
+### Static
+
+|Name |Return Type |Description |
+|:---|:---|:---|
+|ShowDungeonEditor() |void |Creates editor window from menu item at `Tools/Dungeon Editor`. |
 
 # Public Methods
 
@@ -33,3 +39,4 @@ The editor window in which the [[Editor Tool]] and its logic resides.  Only acce
 |:---|:---|:---|
 |OnEnable() |void |Calls `Reload()` and subscribes that function to `AssemblyReloadEvents.afterAssemblyReload` so references are not broken when switching from editor to play mode. |
 |OnDisable() |void |Calls `Reload()` and unsubscribes that function to `AssemblyReloadEvents.afterAssemblyReload` so references are not broken when switching from play mode to editor. |
+|OnGUI() |void |Draws buttons and other UI elements in editor window. |
