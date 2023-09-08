@@ -1,3 +1,5 @@
+_Inherits from `MonoBehavior`_
+
 # Descriptions
 
 Defines a three dimensional grid of [[Cell]]s and has functionality to convert different data into indices in the grid.
