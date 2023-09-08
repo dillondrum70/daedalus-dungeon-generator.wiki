@@ -1,5 +1,5 @@
-![Static Badge](https://img.shields.io/badge/Project%20Status-Pre--Release-yellow)
-![Static Badge](https://img.shields.io/badge/Version-1.0.0-green)
+![Static Badge](https://img.shields.io/badge/Project%20Status-Release-green)
+![Static Badge](https://img.shields.io/badge/Version-1.0.0-blue)
 
 _Notice:  This project is not actively being improved or worked on so the tool is provided as-is for the time being.  Requests for new features may or may not be fulfilled._
 
