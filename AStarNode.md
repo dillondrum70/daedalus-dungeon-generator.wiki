@@ -1,3 +1,5 @@
+_Implements IComparable< [[AStarNode]] >_
+
 # Description
 
 [[AStarNode]] stores all data about each part of a graph in A* so that the algorithm can function.  These nodes are used to run A* then trace back the path through their parents.
