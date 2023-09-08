@@ -42,6 +42,19 @@ High level overviews of specific concepts
 
 ### [[A* Pathfinding]]
 
+# Controls
+
+The [[Editor Tool]] lets you control generation at any point in time as long as you are not working in a build.  Otherwise, the demo scene controls involve:
+
+|Control |Function |
+|:---|:---|
+|Enter |Generates a new dungeon. |
+|Right Click and Drag |Rotate orbit camera. |
+|Scroll Wheel |Zooms in and out. |
+|Space |Toggle first person (only works if there is a generated dungeon). |
+|WASD |Movement in first person. |
+|Mouse |Camera control in first person. |
+
 # Process
 
 ### 1. Grid
