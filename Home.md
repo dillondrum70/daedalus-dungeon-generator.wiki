@@ -1,5 +1,3 @@
-_Notice:  The documentation for this project is currently under construction_
-
 ![Static Badge](https://img.shields.io/badge/Project%20Status-Pre--Release-yellow)
 ![Static Badge](https://img.shields.io/badge/Version-1.0.0-green)
 
