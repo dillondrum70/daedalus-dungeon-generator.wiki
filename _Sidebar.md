@@ -39,6 +39,7 @@
 ### Editor
 
 * [[SaveDungeonEditor]]
+  * [[EditorProperties]]
 
 ### Sample
 
