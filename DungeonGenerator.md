@@ -1,3 +1,5 @@
+_Inherits from `MonoBehavior`_
+
 # Description
 
 This is the entry point for the project.  This class has most of the functions that you will end up using at a high level.  It handles tying in all the other classes to generate the dungeon.
