@@ -1,4 +1,4 @@
-_Inherits from `ScriptableObjects`_
+_Inherits from `ScriptableObject`_
 
 # Description
 
