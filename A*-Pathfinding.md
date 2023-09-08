@@ -4,9 +4,13 @@ A* is a popular pathfinding algorithm often called a "best-first" search that of
 
 Manhattan Distance, one of the heuristics of A* that guides its pathfinding, is calculated by assuming the algorithm can only move in one of the four cardinal directions on a rectangular grid as opposed to "as the crow flies."
 
+![Dungeon Without Stairs](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/5cac1d31-2d9a-46aa-8f3c-d65d150fd68c)
+
 ## Stairs
 
 With a 3D version of A*, the addition would normally include just the additional dimension, but for hallways, we need staircases.  As a result, I add 2 cells for staircases where the bottom cell contains the stairs and the upper cell is a space allowing a player to climb the stairs.  The staircases cost 5 H to travel to instead of the standard 1 H of a normal hallway to dissuade the algorithm from needlessly creating stairs.
+
+![Dungeon With Stairs](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/92ca9408-b8a1-4401-a480-66e1f9e8a55a)
 
 ## Process
 
