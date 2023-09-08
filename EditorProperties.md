@@ -2,7 +2,7 @@ _Inherits from `ScriptableObject`_
 
 # Description
 
-A scriptable object of the properties of the [[SaveDungeonEditor]] script so they can be used as serialized properties.
+A scriptable object of the properties of the [[SaveDungeonEditor]] script so they can be used as serialized properties.  Only exists in Unity Editor due to preprocessor commands.
 
 # Public Properties
 
