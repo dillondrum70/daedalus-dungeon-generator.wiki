@@ -25,7 +25,11 @@ The editor window in which the [[Editor Tool]] and its logic resides.  Only acce
 
 |Name |Return Type |Description |
 |:---|:---|:---|
-|
+|Reload() |void |Sets up serialized properties and gets reference to dungeonParent. |
 
 # Overrides
 
+|Name |Return Type |Description |
+|:---|:---|:---|
+|OnEnable() |void |Calls `Reload()` and subscribes that function to `AssemblyReloadEvents.afterAssemblyReload` so references are not broken when switching from editor to play mode. |
+|OnDisable() |void |Calls `Reload()` and unsubscribes that function to `AssemblyReloadEvents.afterAssemblyReload` so references are not broken when switching from play mode to editor. |
