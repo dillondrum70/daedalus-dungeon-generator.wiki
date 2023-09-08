@@ -48,7 +48,7 @@ Here are a few I've thought of doing but are less likely to happen:
 
 To generate a dungeon, add a [[DungeonGenerator]] component to an object, set the different types of prefabs in the inspector (examples are included in the package with names corresponding to the variables), then open the editor tool under `Tools > Dungeon Editor` and hit generate.
 
-In `/com.dillon-drummond.daedalus-dungeon-generator/~Samples` there is a scene that should already be set up with the [[DungeonGenerator]] component.
+In `/com.dillon-drummond.daedalus-dungeon-generator/Assets/Scenes/` there is a scene that should already be set up with the [[DungeonGenerator]] component.
 
 # Algorithms
 
