@@ -1,6 +1,6 @@
-# Description
+_Implements IEquatable<T>_
 
-Implements IEquatable<T>
+# Description
 
 Represents a room used in the [[AStarNode]] and [[DungeonGenerator]]
 
