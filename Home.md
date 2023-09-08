@@ -1,7 +1,7 @@
 ![Static Badge](https://img.shields.io/badge/Project%20Status-Release-green)
 ![Static Badge](https://img.shields.io/badge/Version-1.0.0-blue)
 
-<img src="https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/101e5267-8236-4328-afcd-e4628826dfc9" alt="Daedalus Icon" width="100" height="100" margin-left="auto" margin-right="auto" />
+<img src="https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/101e5267-8236-4328-afcd-e4628826dfc9" alt="Daedalus Icon" width="100" height="100" style="margin-left=auto; margin-right=auto;" />
 
 _Notice:  This project is not actively being improved or worked on so the tool is provided as-is for the time being.  Requests for new features may or may not be fulfilled._
 
