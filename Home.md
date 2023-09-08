@@ -179,7 +179,7 @@ The resulting prefab should have the following hierarchy architecture with dunge
   * [[Cell]]
   * [[CellTypes]]
 
-* [[DelaunayTriangulation]]
+* [[DelaunayTetrahedralization]]
   * [[Edge]]
   * [[Triangle]]
   * [[Tetrahedron]]
