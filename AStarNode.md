@@ -22,7 +22,7 @@ _Implements IComparable< [[AStarNode]] >_
 |:---|:---|:---|
 |AStarNode(Vector3Int valIndices, float valG, float valH, [[AStarNode]] valParent = null, [[CellTypes]] valType = [[CellTypes]].HALLWAY) |- |Constructor for nodes that takes input for all of the values except it calculates `f`.|
 
-# Overloads
+# Overrides
 
 |Name |Return Type |Description |
 |:---|:---|:---|
