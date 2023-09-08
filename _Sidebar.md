@@ -2,6 +2,8 @@
 
 ### [[Changelog]]
 
+### [[License]]
+
 ## [[Getting Started]]
 
 ## Algorithms
