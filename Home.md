@@ -23,16 +23,16 @@ This project was created with Unity 2021.3.8f1.  There are no dependencies on ot
 
 ![First Person POV](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/cd0cf4f9-b2af-4994-82d3-b9db0a2418a0)
 
-# Disclaimer
-
-Project Icon and Banner - Sandi Gerner
-* [Instagram](https://instagram.com/sandissketchbook?igshid=MzRlODBiNWFlZA==)
-* [Linkedin](https://www.linkedin.com/in/sandi-gerner-a47a4924a/)
+# Third Party Notices
 
 Models and Textures - Infuse Studios 
 * [Product Page](https://www.unrealengine.com/marketplace/en-US/product/a5b6a73fea5340bda9b8ac33d877c9e2)
 * [Unreal Marketplace Agreement](https://www.unrealengine.com/en-US/marketplace-distribution-agreement)
 * [Using Unreal Marketplace Assets in Unity](https://marketplacehelp.epicgames.com/s/article/Can-I-use-these-products-in-other-gaming-engines-like-Source-or-Unity?language=en_US)
+
+Project Icon and Banner - Sandi Gerner
+* [Instagram](https://instagram.com/sandissketchbook?igshid=MzRlODBiNWFlZA==)
+* [Linkedin](https://www.linkedin.com/in/sandi-gerner-a47a4924a/)
 
 # Intent
 
