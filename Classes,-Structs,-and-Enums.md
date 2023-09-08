@@ -13,7 +13,7 @@
   * [[Cell]]
   * [[CellTypes]]
 
-* [[DelaunayTriangulation]]
+* [[DelaunayTetrahedralization]]
   * [[Edge]]
   * [[Triangle]]
   * [[Tetrahedron]]
