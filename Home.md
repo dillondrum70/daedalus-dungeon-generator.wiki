@@ -26,8 +26,8 @@ This project was created with Unity 2021.3.8f1.  There are no dependencies on ot
 # Disclaimer
 
 Project Icon and Banner - Sandi Gerner
-* Instagram - https://instagram.com/sandissketchbook?igshid=MzRlODBiNWFlZA==
-* Linkedin - https://www.linkedin.com/in/sandi-gerner-a47a4924a/
+* [Instagram](https://instagram.com/sandissketchbook?igshid=MzRlODBiNWFlZA==)
+* [Linkedin](https://www.linkedin.com/in/sandi-gerner-a47a4924a/)
 
 Models and Textures - Infuse Studios 
 * [Unreal Marketplace Agreement](https://www.unrealengine.com/en-US/marketplace-distribution-agreement)
