@@ -13,7 +13,14 @@ The editor window in which the [[Editor Tool]] and its logic resides.  Only acce
 |savePath |SerializedProperty |Serialized property for `obj._savePath`. |
 |filePath |SerializedProperty |Serialized property for `obj._filePath`. |
 |dungeonParent |SerializedProperty |Serialized property for `obj._dungeonParent`.  Underneath `obj._dungeonParent`, there should always be a Rooms empty game object and a Paths empty game object.  These should be automatically added upon first running the generator and will be recreated if destroyed. |
-|generator |DungeonGenerator |Reference to dungeon generator. |
+|generator |[[DungeonGenerator]] |Reference to dungeon generator. |
+
+### Constant
+
+|Name |Type |Description |
+|:---|:---|:---|
+|DUNGEON_GAMEOBJECT_NAME |string |Name of the game object with the [[DungeonGenerator]] component. |
+|DUNGEON_PARENT_NAME |string |Name of the game object that all of the dungeon assets reside under. |
 
 # Private Methods
 
