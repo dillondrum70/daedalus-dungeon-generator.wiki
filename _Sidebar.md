@@ -1,5 +1,8 @@
 # [[Home]]
-## Design
+
+# [[Getting Started]]
+
+## Algorithms
 * [[A* Pathfinding]] 
 * [[Delaunay Tetrahedralization]]
 * [[Minimum Spanning Tree]]
