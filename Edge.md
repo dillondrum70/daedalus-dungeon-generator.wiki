@@ -29,7 +29,7 @@ This class represents an edge of a triangle, tetrahedron, or other shape and is 
 |Length() |float |Returns the flat disatance between both points in the edge. |
 
 
-# Overloads
+# Overrides
 
 |Name |Return Type |Description |
 |:---|:---|:---|
