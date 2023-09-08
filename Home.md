@@ -44,7 +44,7 @@ High level overviews of specific concepts
 
 # Controls
 
-The [[Editor Tool]] lets you control generation at any point in time as long as you are not working in a build.  Otherwise, the demo scene controls involve:
+The [[Editor Tool]] lets you control generation at any point in time as long as you are not working in a build.  Otherwise, the play mode controls in the demo scene include:
 
 |Control |Function |
 |:---|:---|
