@@ -3,7 +3,7 @@
 
 <img src="https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/101e5267-8236-4328-afcd-e4628826dfc9" 
      alt="Daedalus Icon"
-     style="height: 100px; width: auto;"/>
+     style="height: 10px; width: auto;"/>
 
 _Notice:  This project is not actively being improved or worked on so the tool is provided as-is for the time being.  Requests for new features may or may not be fulfilled._
 
