@@ -1,3 +1,5 @@
+_Implements `IEquatable< [[Triangle]] >`_
+
 # Description
 
 This class stores data defining a triangle with three points.  It also contains methods that allow conversion between triangles and edges.
