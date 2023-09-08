@@ -29,7 +29,7 @@ This class stores data defining a triangle with three points.  It also contains 
 |ContainsEdge([[Edge]] edge) |bool |Checks if the triangle contains the given edge. |
 |DrawGizmos() |void |Called within `OnDrawGizmos()` in components for debugging purposes.  Draws the triangle's edges. |
 
-# Overloads
+# Overrides
 
 |Name |Return Type |Description |
 |:---|:---|:---|
