@@ -4,6 +4,8 @@ A* is a popular pathfinding algorithm often called a "best-first" search that of
 
 Manhattan Distance, one of the heuristics of A* that guides its pathfinding, is calculated by assuming the algorithm can only move in one of the four cardinal directions on a rectangular grid as opposed to "as the crow flies."
 
+This project uses a specialized version of A* in 3D to determine efficient paths for hallways.
+
 ![Dungeon Without Stairs](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/5cac1d31-2d9a-46aa-8f3c-d65d150fd68c)
 
 ## Stairs
