@@ -18,6 +18,8 @@ With a 3D version of A*, the addition would normally include just the additional
 
 1. Save a list of open nodes (in a Priority Queue that sorts for the lowest F value) and closed nodes.
 
-2. Add the next node with the least F (closest to the goal), visit all adjacent cells by adding them to the open lists, and add the cell to the visited list.  Stop searching if the next node is the goal.
+2. Start with a given node and pop the node with the least F (closest to goal/shortest path so far) off the open list.  This will be the first node at the beginning.
 
-3. Repeat for each node until the goal is reached.
+3. Add the surrounding nodes by visiting all adjacent cells by adding them to the open lists, and add the cell to the visited list.  Stop searching if the next node is the goal.
+
+4. Repeat steps 2 and 3 for each node until the goal is reached.  If open is empty before the goal is reached, then A* failed.  This may happen if there are no empty cells adjacent to a room because other hallways are taking up that space for example.
