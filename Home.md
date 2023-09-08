@@ -15,9 +15,7 @@ _Notice:  This project is not actively being improved or worked on so the tool i
 
 Daedalus Dungeon Generator is a plugin for Unity that can generate random dungeons using prefabs as puzzle pieces and assembling them inside a grid using Delaunay Tetrahedralization to determine efficient connections between rooms and A* to trace paths between  rooms.  This is a solo project.
 
-This project was created with Unity 2021.3.8f1.  
-
-The only dependency is Unity.VisualScripting.
+This project was created with Unity 2021.3.8f1.  There are no dependencies on other packages in the project.
 
 ![Generated Dungeon](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/633241fd-ebcd-49bb-bc53-d74dcc2e19c9)
 
