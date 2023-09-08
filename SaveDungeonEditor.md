@@ -1,13 +1,31 @@
+_Inherits from `EditorWindow`_
+
 # Description
 
-
+The editor window in which the [[Editor Tool]] and its logic resides.  Only accessible in Unity Editor due to preprocessor commands.
 
 # Private Properties
 
-
+|Name |Type |Description |
+|:---|:---|:---|
+|obj |[[EditorProperties]] |Object that stores data for serialized properties for the editor window.
+|editorObject |SerializedObject |Serialized object of `obj`. |
+|savePath |SerializedProperty |Serialized property for `obj._savePath`. |
+|filePath |SerializedProperty |Serialized property for `obj._filePath`. |
+|dungeonParent |SerializedProperty |Serialized property for `obj._dungeonParent`.  Underneath `obj._dungeonParent`, there should always be a Rooms empty game object and a Paths empty game object.  These should be automatically added upon first running the generator and will be recreated if destroyed. |
+|generator |DungeonGenerator |Reference to dungeon generator. |
 
 # Private Methods
 
-
+|Name |Return Type |Description |
+|:---|:---|:---|
+|
 
 # Public Methods
+
+|Name |Return Type |Description |
+|:---|:---|:---|
+|
+
+# Overrides
+
