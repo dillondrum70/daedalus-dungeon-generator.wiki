@@ -1,6 +1,8 @@
 # [[Home]]
 
-# [[Getting Started]]
+### [[Changelog]]
+
+## [[Getting Started]]
 
 ## Algorithms
 * [[A* Pathfinding]] 
