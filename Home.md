@@ -57,6 +57,14 @@ To generate a dungeon, add a [[DungeonGenerator]] component to an object, set th
 
 In `/com.dillon-drummond.daedalus-dungeon-generator/Assets/Scenes/` there is a scene that should already be set up with the [[DungeonGenerator]] component.
 
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/74fc2808-745b-4382-9fc8-81c6f2e6e27f)
+
+[[DungeonGenerator]] component added to a game object.
+
+![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/c4c07afd-03be-419e-9c9d-bfcb371741a4)
+
+Prefabs set in [[DungeonGenerator]].
+
 # Algorithms
 
 High level overviews of specific concepts
