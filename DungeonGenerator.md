@@ -74,7 +74,7 @@ To generate a dungeon, add this component to an object, set the different types 
 |:---|:---|:---|
 |Clear() |void |Delete the current dungeon, call `Setup()`, and reinitialize most of the [[DungeonGenerator]] data structures to prepare for another Generate(). |
 |Generate() |void |Calls StartCoroutine on GenerateDungeon.  Using a coroutine prevents Unity from hanging as the dungeon is generated on the main thread. |
-|GenerateDungeon() |IEnumerator | Executes the steps outline in [[Process]] using private members.  Prints debug log for duration of algorithm.|
+|GenerateDungeon() |IEnumerator | A coroutine that executes the steps outline in [[Process]] using private members.  Prints debug log for duration of algorithm.|
 
 # Overrides
 
