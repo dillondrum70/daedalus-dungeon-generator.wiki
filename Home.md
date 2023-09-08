@@ -3,7 +3,7 @@
 <p align="center">
     <img src="https://img.shields.io/badge/Project%20Status-Release-green" alt="Release Status Badge" />
     <img src="https://img.shields.io/badge/Version-1.0.0-blue" alt="Version Badge" />
-    <br>
+    <p>&nbsp</p>
     <img src="https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/101e5267-8236-4328-afcd-e4628826dfc9" alt="Daedalus Icon" width="100" height="100" style="align-items=center; justify-content=center;" />
 </p>
 
