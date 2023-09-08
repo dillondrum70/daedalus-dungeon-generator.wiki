@@ -1,4 +1,4 @@
-_Implements IEquatable<T>_
+_Implements IEquatable< T >_
 
 # Description
 
