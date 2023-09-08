@@ -21,7 +21,7 @@ Represents a room used in the [[AStarNode]] and [[DungeonGenerator]]
 |ContainsIndex(Vector3Int **index**, out Cell **outCell**) |bool |Returns true if one of the cells in the room matches the passed index and returns that cell as an out parameter `outCell`. |
 |ClosestValidStartCell(Vector3 **goalIndex**, Grid **grid**) |Vector3Int |Returns the indices of the closest cell in the room to the goal index that has an open side (one that A* can pathfind towards and is not taken up by another hallway). |
 
-# Overloads
+# Overrides
 
 |Name|Return Type|Description|
 |:---|:---|:---|
