@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-    <img src="https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/354a8282-76ec-44f2-ae1c-edc9c7ad1039" alt="Daedalus Icon" width="100" height="100" style="align-items=center; justify-content=center;" />
+    <img src="https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/b3fb3f1e-d136-49dc-b42f-f7a2acbe7c9f" alt="Daedalus Icon" width="100" height="100" style="align-items=center; justify-content=center;" />
 </p>
 
 _Notice:  This project is not actively being improved or worked on so the tool is provided as-is for the time being.  Requests for new features may or may not be fulfilled._
