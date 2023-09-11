@@ -61,15 +61,15 @@ Here are a few I've thought of doing but are less likely to happen:
 
 To generate a dungeon, add a [[DungeonGenerator]] component to an object, set the different types of prefabs in the inspector (examples are included in the package with names corresponding to the variables), then open the editor tool under `Tools > Dungeon Editor` and hit generate.
 
-![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/74fc2808-745b-4382-9fc8-81c6f2e6e27f)
+![DungeonGeneratorComponent](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/a0b99177-ffe0-4a0a-a55a-6f8b892d6fa9)
 
 [[DungeonGenerator]] component added to a game object.
 
-![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/c4c07afd-03be-419e-9c9d-bfcb371741a4)
+![DungeonGeneratorPrefabs](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/fbd914ea-9594-43ab-a4bc-92f25715d637)
 
 Prefabs set in [[DungeonGenerator]].
 
-![GameObject Structure](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
+![GameObject Structure](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/f13cbbbd-4920-4256-a910-5e7606d4e954)
 
 The resulting prefab should have the above hierarchy architecture with dungeon assets under Paths and Rooms.  This will be automatically set during generation as long as `roomParent` and `pathParent` are null.
 
@@ -102,7 +102,7 @@ The [[Editor Tool]] lets you control generation at any point in time as long as 
 
 The first part of the project that acts as the backbone for everything else is the Grid component.  This stores the state of all cells in the dungeon that way they can later be populated with assets.
 
-![Grid Debug Draw](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/00a45fe7-3799-4775-8ed8-c33ee8c574f4) 
+![Grid Debug Draw](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/6d573558-aae1-451e-a9b1-e66cdd257721) 
 
 ### 2. Place Rooms
 
@@ -152,7 +152,7 @@ The last step is to place assets.  While many of the assets reside within the pr
 
 The Editor Tool is used to run the generator in the editor, clear the generated dungeon, and save the generated dungeon to a new prefab file at a given location with a given name.
 
-![Menu Location](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/2c0a2a7c-3030-48b5-82e5-01ca9b25f811)
+![Menu Location](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/83eac4c0-4359-4784-b736-259f4708e080)
 
 Menu option that opens the editor.
 
