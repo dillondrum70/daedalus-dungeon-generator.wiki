@@ -18,15 +18,15 @@ A simpler algorithm is Delaunay Triangulation which operates in two dimensions m
 
 2. Create new triangles from edges if the added point lies within an existing triangle's circumcircle.
 
-![First Point](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/5e63f994-61d7-4326-af2b-5f01b802f1bb)
+![First Point](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/ee51d7b9-532c-4c4f-bf8d-722fbd853a06)
 [2]
 
 3. Remove edges shared by more than one circumsphere to prevent lines from overlapping.
 
-![Second Point](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/0acc0f8c-7685-453d-8c4f-b7930163d5c4)
+![Second Point](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/e10b6075-2913-4512-bf00-31f747bf14b9)
 [2]
 
-![Edge Removal](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/0b9e7898-e7d8-4936-84d8-f8e35d8ae1de)
+![Edge Removal](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/90aa6b97-7ff2-436e-8820-d7e074bf11dc)
 [2]
 
 4. Repeat until all points are added to the graph.
@@ -37,10 +37,10 @@ A simpler algorithm is Delaunay Triangulation which operates in two dimensions m
 
 Tetrahedralization is very similar to Triangulation.  It adds an extra dimmension.  Where a triangle is three edges, a tetrahedron is four triangles.  Hallways won't cross due to this process and closer rooms will be connected rather than rooms on opposite corners for example.
 
-![A Tetrahedron](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/6b168783-f87e-4dfa-a029-0771d94f310c)
+![A Tetrahedron](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/4b54e3de-4b9c-46bc-9ac5-4236f401c5d0)
 [3]
 
-![Tetrahedralized Dungeon](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/00139e49-8e77-49c1-b121-106e64f7bf68)
+![Tetrahedralized Dungeon](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/945ac73d-59b5-49a8-bbb0-439588fbbc65)
 [3]
 
 ## Errors
