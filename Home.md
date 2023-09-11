@@ -25,7 +25,7 @@ This project was created with Unity 2021.3.8f1.  There are no dependencies on ot
 
 ![Generated Dungeon](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/633241fd-ebcd-49bb-bc53-d74dcc2e19c9)
 
-![First Person POV](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/cd0cf4f9-b2af-4994-82d3-b9db0a2418a0)
+![First Person POV](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/b700a6f8-8191-404c-ae52-d504647cf43e)
 
 # Third Party Notices
 
