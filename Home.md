@@ -201,6 +201,7 @@ The resulting prefab should have the following hierarchy architecture with dunge
 ### Editor
 
 * [[SaveDungeonEditor]]
+  * [[EditorProperties]]
 
 ### Sample
 
