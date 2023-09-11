@@ -1,6 +1,6 @@
 To generate a dungeon, add a [[DungeonGenerator]] component to an object, set the different types of prefabs in the inspector (examples are included in the package with names corresponding to the variables), then open the editor tool under `Tools > Dungeon Editor` and hit generate.
 
-In `/com.dillon-drummond.daedalus-dungeon-generator/Assets/Scenes/` there is a scene that should already be set up with the [[DungeonGenerator]] component.
+If you get an error about the `/Samples/Scenes/` folder, do not worry.  Unity packages do not support scenes but it is not required for the package to work.
 
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/74fc2808-745b-4382-9fc8-81c6f2e6e27f)
 
