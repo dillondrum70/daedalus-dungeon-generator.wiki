@@ -168,7 +168,7 @@ Menu option that opens the editor.
 
 The resulting prefab should have the following hierarchy architecture with dungeon assets under Paths and Rooms:
 
-![GameObject Structure](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
+![GameObject Structure](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/f13cbbbd-4920-4256-a910-5e7606d4e954)
 
 # Classes, Structs, and Enums
 
