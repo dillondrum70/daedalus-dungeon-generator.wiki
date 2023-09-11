@@ -6,13 +6,13 @@ Manhattan Distance, one of the heuristics of A* that guides its pathfinding, is 
 
 This project uses a specialized version of A* in 3D to determine efficient paths for hallways.
 
-![Dungeon Without Stairs](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/5cac1d31-2d9a-46aa-8f3c-d65d150fd68c)
+![Dungeon Without Stairs](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/87c064eb-5972-4ea1-b1b1-cbeb54fb86f6)
 
 ## Stairs
 
 With a 3D version of A*, the addition would normally include just the additional dimension, but for hallways, we need staircases.  As a result, I add 2 cells for staircases where the bottom cell contains the stairs and the upper cell is a space allowing a player to climb the stairs.  The staircases cost 5 H to travel to instead of the standard 1 H of a normal hallway to dissuade the algorithm from needlessly creating stairs.
 
-![Dungeon With Stairs](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/92ca9408-b8a1-4401-a480-66e1f9e8a55a)
+![Dungeon With Stairs](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/e436ae63-4d07-47c6-ba58-ccd6c5b53b57)
 
 ## Process
 
