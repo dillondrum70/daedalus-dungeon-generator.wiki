@@ -14,7 +14,7 @@
 _Notice:  This project is not actively being improved or worked on so the tool is provided as-is for the time being.  Requests for new features may or may not be fulfilled._
 
 <p align="center">
-    <img src="https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/aff9b798-ea30-4925-b9de-16ebc53b5dbf" alt="Demo GIF" />
+    <img src="https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/354a8282-76ec-44f2-ae1c-edc9c7ad1039" alt="Demo GIF" />
 </p>
 
 # Overview
