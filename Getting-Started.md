@@ -12,4 +12,4 @@ Prefabs set in [[DungeonGenerator]].
 
 ![GameObject Structure](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
 
-The resulting prefab should have the above hierarchy architecture with dungeon assets under Paths and Rooms.  This will be automatically set during generation.
+The resulting prefab should have the above hierarchy architecture with dungeon assets under Paths and Rooms.  This will be automatically set during generation as long as `roomParent` and `pathParent` are null.
