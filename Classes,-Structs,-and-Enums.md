@@ -27,6 +27,7 @@
 ### Editor
 
 * [[SaveDungeonEditor]]
+  * [[EditorProperties]]
 
 ### Sample
 
