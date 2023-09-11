@@ -9,3 +9,7 @@ If you get an error about the `/Samples/Scenes/` folder, do not worry.  Unity pa
 ![image](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/c4c07afd-03be-419e-9c9d-bfcb371741a4)
 
 Prefabs set in [[DungeonGenerator]].
+
+![GameObject Structure](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/93494b7d-1df0-42d2-ae56-7af045d138ae)
+
+The resulting prefab should have the above hierarchy architecture with dungeon assets under Paths and Rooms.
