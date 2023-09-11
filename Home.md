@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/35d9cc2d-6d57-4b8b-9b4b-232f4c9f3e46" alt="Daedalus Banner" style="align-items=center; justify-content=center;" />
+    <img src="https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/50956628-71ac-4ea7-aa90-5fd3b9df2367" alt="Daedalus Banner" style="align-items=center; justify-content=center;" />
 </p>
 
 <p align="center">
