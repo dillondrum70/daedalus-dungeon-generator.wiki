@@ -13,7 +13,7 @@ A simpler algorithm is Delaunay Triangulation which operates in two dimensions m
 
 1. Create a triangle that encompasses every point.
 
-![Super Tetrahedron](https://github.com/dillondrum70/GPR340-Dungeon_Generation/assets/70776550/e8dac3e3-747e-45b0-9053-e3b24e22f302)
+![Super Tetrahedron](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/c5d61f86-3e33-473c-b8f4-cb262f92b44a)
 [2]
 
 2. Create new triangles from edges if the added point lies within an existing triangle's circumcircle.
