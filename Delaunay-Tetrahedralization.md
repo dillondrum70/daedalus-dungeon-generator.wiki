@@ -4,7 +4,7 @@ Delaunay Tetrahedralization is a method of adding points to a three dimensional 
 
 ## Triangulation
 
-![Example Plot](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/f483ab46-81f4-4d9a-9e01-bc01fcf27009)
+![Example Plot](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/76f107db-d59c-4a55-bbbd-2f1943ba7067)
 [1]
 
 A simpler algorithm is Delaunay Triangulation which operates in two dimensions making it easier to explain.  Where points in a tetrahedralization are contained by a tetrahedron's circumsphere, triangulation uses the circumcircle of triangles.  For reference, a tetrahedron is a shape comprised of four triangles and four points total.
