@@ -3,6 +3,14 @@ _Page Under Construction_
 # Description
 Each of the following prefabs controls what assets are placed during dungeon generation.  These can be modified to give your dungeon any style you want to fit your game.  These prefabs can be set on the [[DungeonGenerator]] component.
 
+![image](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/7ad34eac-686f-426a-a454-bb305b7b4cff)
+
+Room Generation Example
+
+![image](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/75bde713-a43c-4ea2-8a11-e97311abd1df)
+
+Hallway Generation Example
+
 # Prefabs
 
 ### Arch
