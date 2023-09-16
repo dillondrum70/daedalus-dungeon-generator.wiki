@@ -17,6 +17,8 @@
 
 ## [[Editor Tool]]
 
+## [[Prefabs]]
+
 ## [[Classes, Structs, and Enums]]
 
 ### Runtime
