@@ -6,6 +6,8 @@
 
 ### [[Third Party Notices]]
 
+## [[Installation]]
+
 ## [[Getting Started]]
 
 ## Algorithms
