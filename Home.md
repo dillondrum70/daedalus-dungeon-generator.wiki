@@ -65,6 +65,8 @@ https://github.com/dillondrum70/daedalus-dungeon-generator.git
 
 ![image](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/aac21155-f6d5-4d64-9e94-7532994c0bdc)
 
+Additionally, you can download the package and install from disk.
+
 # Getting Started
 
 To generate a dungeon, add a [[DungeonGenerator]] component to an object, set the different types of prefabs in the inspector (examples are included in the package with names corresponding to the variables), then open the editor tool under `Tools > Dungeon Editor` and hit generate.
