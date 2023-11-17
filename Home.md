@@ -57,6 +57,14 @@ Here are a few I've thought of doing but are less likely to happen:
 - [ ] Use Wave Function Collapse to place walls, pillars, and other assets
 - [ ] Restructure tool to allow for custom rooms that take up multiple cells and have defined entry and exit points that are used during generation (i.e. a great hall with a main door, two doors on the first floor to the right and left, and one door on the second floor at the top of a flight of stairs)
 
+# Installation
+
+Install the package by going to the unity package manager and installing with the following git url:
+
+https://github.com/dillondrum70/daedalus-dungeon-generator.git
+
+![image](https://github.com/dillondrum70/daedalus-dungeon-generator/assets/70776550/aac21155-f6d5-4d64-9e94-7532994c0bdc)
+
 # Getting Started
 
 To generate a dungeon, add a [[DungeonGenerator]] component to an object, set the different types of prefabs in the inspector (examples are included in the package with names corresponding to the variables), then open the editor tool under `Tools > Dungeon Editor` and hit generate.
