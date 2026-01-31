@@ -15,7 +15,7 @@ To generate a dungeon, add this component to an object, set the different types 
 |grid| [[Grid]]|Stores the reference to the grid component. |
 |dungeonParent|Transform| Parent transform under which all prefabs spawned during generation.  This is also the prefab saved with the Editor Tool. |
 |displayAlgorithmTime| bool| Whether or not algorithm time is displayed in console after each step of generation and displays total time at the end.|
-|displayAStarAlgorithmTime | bool| Whether or not more specific timing details are logged for the A* algorithm.|
+|displayAStarAlgorithmTime | bool| Whether or not more verbose timing details are logged for the A* algorithm.|
 |debugMode| [[DebugMode]]| Stores current debug setting for what lines are drawn in `OnDrawGizmos`.|
 |room| GameObject|This is the room spawned in grid cells marked by [[CellTypes]].ROOM.  Everything inside this prefab should fit within a 1x1 unity unit cube. |
 |roomParent| Transform|This is the transform parent under which room prefabs, walls, and pillars are spawned. |
